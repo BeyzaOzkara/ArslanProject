@@ -348,7 +348,6 @@ class SiparisList(models.Model):
     KartAktif = models.IntegerField(null=True)
     SiparisTamam = models.CharField(null=True)
     SiparisDurum = models.CharField(null=True)
-    SiparisKg = models.FloatField(null=True, verbose_name="Sipariş Kg (sonradaneklendi)")
     SiparisAdet = models.FloatField(null=True)
     GirenKg = models.FloatField(null=True, verbose_name="Sipariş Kg")
     GirenAdet = models.FloatField(null=True)
@@ -363,6 +362,12 @@ class SiparisList(models.Model):
     PresKodu = models.CharField(null=True)
     Profil_Gramaj = models.FloatField(null=True)
     YuzeyOzelligi = models.CharField(null=True)
+
+    @property
+    def SiparisKg(self):
+        if self.SiparisAdet is None or self.Siparismm is None or self.Profil_Gramaj is None:
+            return None
+        return self.SiparisAdet * self.Siparismm * self.Profil_Gramaj / 1000
 
     class Meta:
         managed = False
