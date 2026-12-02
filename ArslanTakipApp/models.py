@@ -343,6 +343,7 @@ class SiparisList(models.Model):
     Rota = models.CharField(null=True, blank=True)
     Kimlik = models.IntegerField(primary_key=True)
     KartNo = models.IntegerField(null=True)
+    KartTuru = models.CharField(null=True)
     ProfilNo = models.CharField(null=True)
     BulunduguYer = models.CharField(null=True)
     KartAktif = models.IntegerField(null=True)
