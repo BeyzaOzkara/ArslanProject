@@ -1,6 +1,6 @@
 from django.urls import path, include
 from . import views
-from . import api_views
+from . import api_views, yuda_offers
 from django.contrib.auth import views as auth_views
 from django.contrib.auth.decorators import login_required
 from .views import RegisterView, ResetPasswordView
@@ -116,6 +116,8 @@ urlpatterns = [
     path('yudas', login_required(views.YudasView.as_view()), name='yudas'),
     path('yudas/list' ,views.yudas_list),
 
+    path('yuda/<int:yuda_id>/teklifler/', yuda_offers.offers_page, name='yuda_offers'),
+    path('yuda/<int:yuda_id>/teklifler/<int:offer_id>/pdf/', yuda_offers.offer_pdf, name='yuda_offer_pdf'),
     path('yudaDetail/<str:yId>', views.yudaDetail, name='yudaDetail'),
     path('yudakalipno', views.yudaDetail_kalipno, name='yudaDetailKalipNo'),
     path('yudaDetail2/<str:yId>', views.yudaDetail2, name='yudaDetail2'),

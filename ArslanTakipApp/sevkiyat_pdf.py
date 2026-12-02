@@ -5,13 +5,9 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 
-def build_sevkiyat_pdf(context):
-    from reportlab.lib import colors
-    from reportlab.lib.pagesizes import A4
-    from reportlab.lib.styles import ParagraphStyle
+def register_turkish_pdf_font():
     from reportlab.pdfbase import pdfmetrics
     from reportlab.pdfbase.ttfonts import TTFont
-    from reportlab.platypus import SimpleDocTemplate, Paragraph, Table, TableStyle
 
     if 'SevkiyatFont' not in pdfmetrics.getRegisteredFontNames():
         candidates = [os.environ.get('SEVKIYAT_PDF_FONT', ''),
@@ -22,6 +18,15 @@ def build_sevkiyat_pdf(context):
         if not font:
             raise RuntimeError('PDF için Türkçe TTF font bulunamadı; SEVKIYAT_PDF_FONT tanımlayın.')
         pdfmetrics.registerFont(TTFont('SevkiyatFont', font))
+
+
+def build_sevkiyat_pdf(context):
+    from reportlab.lib import colors
+    from reportlab.lib.pagesizes import A4
+    from reportlab.lib.styles import ParagraphStyle
+    from reportlab.platypus import SimpleDocTemplate, Paragraph, Table, TableStyle
+
+    register_turkish_pdf_font()
     normal = ParagraphStyle('normal', fontName='SevkiyatFont', fontSize=9, leading=13)
     heading = ParagraphStyle('heading', parent=normal, fontSize=12, leading=17,
                              textColor=colors.HexColor('#1f3864'), spaceBefore=14, spaceAfter=8)

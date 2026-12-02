@@ -1,0 +1,32 @@
+{% load static %}
+  {{ catalog|json_script:"offer-catalog" }}
+  <form method="post" action="{% url 'ArslanTakipApp:yuda_offers' yuda.pk %}" id="candidate-grid">
+    {% csrf_token %}<input type="hidden" name="grid_version" value="{{ grid_version }}">{{ formset.management_form }}{{ formset.non_form_errors }}
+    {% if offer_targets %}
+    <div class="mb-2">
+      <details class="mr-3"{% if selected_target %} open{% endif %}>
+        <summary>Mevcut taslak veya revizyonla devam et</summary>
+        <label class="sr-only" for="offer-target">Taslak veya revizyon seç</label>
+        <select id="offer-target" class="custom-select custom-select-sm" name="target">
+          <option value="">Yeni teklif oluştur</option>
+          {% for offer in offer_targets %}
+          <option value="{{ offer.pk }}"{% if selected_target == offer.pk|stringformat:"s" %} selected{% endif %}>{{ offer.reference }} · {{ offer.get_status_display }}</option>
+          {% endfor %}
+        </select>
+      </details>
+    </div>
+    {% endif %}
+    <p class="small text-muted mb-2">Seçilen her kalıp için ayrı bir teklif ve PDF oluşturulur.</p>
+    <div id="candidate-rows">
+      {% for row in formset %}{% include "ArslanTakipApp/yudaOfferRow.html" %}{% endfor %}
+    </div>
+    <div class="d-flex flex-wrap justify-content-between align-items-center border-top pt-3">
+      <button type="button" class="btn btn-outline-primary" id="candidate-add">
+        <i class="fas fa-plus mr-1" aria-hidden="true"></i> Kalıp ekle
+      </button>
+      <button class="btn btn-primary" name="action" value="save_offer">Kaydet</button>
+    </div>
+    <p id="candidate-status" class="small text-danger mb-0" role="status"></p>
+  </form>
+  <template id="candidate-empty">{% include "ArslanTakipApp/yudaOfferRow.html" with row=formset.empty_form %}</template>
+<script src="{% static 'ArslanTakipApp/yudaOffers.js' %}" defer></script>

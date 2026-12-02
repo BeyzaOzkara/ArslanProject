@@ -1,0 +1,9 @@
+{% if snapshot.totals %}
+  {% for currency, total in snapshot.totals.items %}
+  <span class="d-block">{{ total }} {{ currency }}</span>
+  {% endfor %}
+{% elif snapshot %}
+  {{ snapshot.total }} {{ snapshot.currency }}
+{% else %}
+  —
+{% endif %}

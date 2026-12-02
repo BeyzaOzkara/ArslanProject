@@ -1,0 +1,68 @@
+{% if offer_panel %}
+<section class="card" aria-labelledby="yuda-offer-heading">
+  <div class="card-header d-flex align-items-center p-0">
+    <h2 id="yuda-offer-heading" class="flex-grow-1 mb-0">
+      <button type="button" class="btn btn-block text-left px-3 py-2 yuda-offer-toggle collapsed"
+            data-toggle="collapse" data-target="#yuda-offer-content"
+            aria-expanded="false" aria-controls="yuda-offer-content">
+        <span class="font-weight-bold"><i class="fas fa-tags mr-2" aria-hidden="true"></i>Teklifler</span>
+        <i class="fas fa-chevron-down yuda-offer-chevron ml-2" aria-hidden="true"></i>
+      </button>
+    </h2>
+    {% if offer_panel.can_edit %}
+    <button type="button" class="btn btn-primary btn-sm mr-3 text-nowrap" data-toggle="modal"
+            data-target="#yuda-offer-modal" aria-controls="yuda-offer-modal" aria-haspopup="dialog">
+      <i class="fas fa-plus mr-1" aria-hidden="true"></i> Teklif Ver
+    </button>
+    {% endif %}
+  </div>
+  <button type="button" class="btn btn-block text-left p-0 mt-0 yuda-offer-toggle collapsed"
+          data-toggle="collapse" data-target="#yuda-offer-content"
+          aria-expanded="false" aria-controls="yuda-offer-content">
+      <span class="yuda-offer-stats">
+        <span class="yuda-offer-stat yuda-offer-stat-total">
+          <i class="far fa-file-alt" aria-hidden="true"></i>
+          <span>Toplam <strong>{{ offer_panel.stats.total }}</strong></span>
+        </span>
+        <span class="yuda-offer-stat yuda-offer-stat-approved">
+          <i class="fas fa-check" aria-hidden="true"></i>
+          <span>Teknik onay <strong>{{ offer_panel.stats.approved }}</strong></span>
+        </span>
+        <span class="yuda-offer-stat yuda-offer-stat-rejected">
+          <i class="fas fa-times" aria-hidden="true"></i>
+          <span>Teknik ret <strong>{{ offer_panel.stats.rejected }}</strong></span>
+        </span>
+        <span class="yuda-offer-stat yuda-offer-stat-pending">
+          <i class="far fa-clock" aria-hidden="true"></i>
+          <span>Bekleyen <strong>{{ offer_panel.stats.pending }}</strong></span>
+        </span>
+      </span>
+  </button>
+  <div id="yuda-offer-content" class="collapse">
+    <div class="card-body pt-0">
+      {% with panel=offer_panel %}
+        {% include "ArslanTakipApp/yudaOfferContent.html" with yuda=panel.yuda can_edit=panel.can_edit candidates=panel.candidates offers=panel.offers embedded=True %}
+      {% endwith %}
+    </div>
+  </div>
+</section>
+{% if offer_panel.can_edit %}
+<div class="modal fade" id="yuda-offer-modal" tabindex="-1" aria-labelledby="yuda-offer-modal-title" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title h5" id="yuda-offer-modal-title">Teklif Ver</h2>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Kapat">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        {% with panel=offer_panel %}
+          {% include "ArslanTakipApp/yudaOfferEditor.html" with yuda=panel.yuda formset=panel.formset catalog=panel.catalog offer_targets=panel.offer_targets grid_version=panel.grid_version %}
+        {% endwith %}
+      </div>
+    </div>
+  </div>
+</div>
+{% endif %}
+{% endif %}

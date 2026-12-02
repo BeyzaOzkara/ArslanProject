@@ -1,0 +1,15 @@
+  {% include "ArslanTakipApp/yudaOfferTable.html" %}
+  {% if can_edit %}
+    {% if not embedded %}{% include "ArslanTakipApp/yudaOfferEditor.html" %}{% endif %}
+  {% else %}
+  {% if embedded %}<details class="mb-2"><summary>Kalıp adayları</summary>{% else %}<h2 class="h5">Kalıp adayları</h2>{% endif %}
+  <ul>{% for candidate in candidates %}
+    <li>{{ candidate.drawing }} · {{ candidate.get_technical_display }} · {{ candidate.die|default_if_none:"—" }} · Toplam {{ candidate.total|default_if_none:"—" }}</li>
+  {% empty %}<li>Henüz kalıp kaydı yok.</li>{% endfor %}</ul>
+  {% if embedded %}</details>{% endif %}
+  {% endif %}
+
+  {% if not embedded %}
+  <p>Teknik ret oranı {% if stats.technical_rate is not None %}%{{ stats.technical_rate }}{% else %}—{% endif %}
+    · Müşteri reddi {{ stats.commercial_rejected }} · Ticari ret oranı {% if stats.commercial_rate is not None %}%{{ stats.commercial_rate }}{% else %}—{% endif %}</p>
+  {% endif %}

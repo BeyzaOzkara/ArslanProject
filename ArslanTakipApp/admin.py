@@ -92,3 +92,6 @@ class MailReportSettingsAdmin(admin.ModelAdmin):
     def has_delete_permission(self, request, obj=None):
         # Ayar kaydını silmek yerine gönderim pasife alınabilir.
         return False
+
+admin.site.register(DieCatalogPrice)
+admin.site.register(BolsterCatalogPrice)

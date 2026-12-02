@@ -442,6 +442,11 @@
               <small>
                   ${item.Tarih}
               </small>
+              ${item.offer_summary && Object.keys(item.offer_summary).length ? `
+              <br><a href="yuda/${item.id}/teklifler/" class="small">
+                Teklifler · Onay ${item.offer_summary.approved || 0} · Ret ${item.offer_summary.rejected || 0} · Bekleyen ${item.offer_summary.pending || 0}
+              </a>
+              <div class="small">${(item.offer_summary.offers || []).join('<br>')}</div>` : ''}
           </td>
           <td>
               <a>${item.MusteriFirmaAdi}</a>

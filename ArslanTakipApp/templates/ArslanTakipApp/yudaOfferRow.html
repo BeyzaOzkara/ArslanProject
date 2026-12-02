@@ -1,0 +1,56 @@
+<div class="card shadow-none border mb-3 yuda-candidate" data-candidate>
+  <div class="card-header bg-light py-2">
+    <div class="form-check">
+      <input class="form-check-input" type="checkbox" id="{{ row.prefix }}-selected" name="selected_rows"
+             value="{{ row.prefix }}" aria-label="Teklif için seç"{% if row.selected_for_offer %} checked{% endif %}>
+      <label class="form-check-label" for="{{ row.prefix }}-selected">Teklife dahil et</label>
+    </div>
+  </div>
+  <div class="card-body px-3 pt-2 pb-0">
+    {{ row.id }}{{ row.id.errors }}{{ row.non_field_errors }}
+    <div class="form-row">
+      {% include "ArslanTakipApp/yudaOfferField.html" with field=row.drawing label="Resim no" %}
+      {% include "ArslanTakipApp/yudaOfferField.html" with field=row.technical label="Teknik durum" %}
+      {% include "ArslanTakipApp/yudaOfferField.html" with field=row.kind label="Kalıp tipi" %}
+      {% include "ArslanTakipApp/yudaOfferField.html" with field=row.figures label="Figür" %}
+      {% include "ArslanTakipApp/yudaOfferField.html" with field=row.weight label="Gramaj (kg/m)" %}
+      {% include "ArslanTakipApp/yudaOfferField.html" with field=row.category label="Kategori" %}
+      <div class="form-group col-6 col-md-4 col-xl-2">
+        <label class="small mb-1" for="{{ row.prefix }}-press">Pres</label>
+        <select class="form-control form-control-sm" id="{{ row.prefix }}-press" data-press></select>
+        {{ row.die }}{{ row.die.errors }}
+      </div>
+      <div class="form-group col-6 col-md-4 col-xl-2">
+        <label class="small mb-1" for="{{ row.prefix }}-diameter">Çap (mm)</label>
+        <select class="form-control form-control-sm" id="{{ row.prefix }}-diameter" data-diameter></select>
+      </div>
+      <div class="form-group col-6 col-md-4 col-xl-2">
+        <label class="small mb-1" for="{{ row.prefix }}-length">Paket boyu (mm)</label>
+        <select class="form-control form-control-sm" id="{{ row.prefix }}-length" data-length></select>
+        <small class="d-block text-muted" data-ring></small>
+      </div>
+      {% include "ArslanTakipApp/yudaOfferField.html" with field=row.has_bolster label="Bolster var mı?" %}
+      <div class="form-group col-6 col-md-4 col-xl-2">
+        <label class="small mb-1" for="{{ row.prefix }}-bolster-size">Bolster</label>
+        <select class="form-control form-control-sm" id="{{ row.prefix }}-bolster-size" data-bolster></select>
+        {{ row.bolster }}{{ row.bolster.errors }}
+      </div>
+    </div>
+    <div class="form-row border-top pt-2">
+      {% include "ArslanTakipApp/yudaOfferField.html" with field=row.die_list_price label="Kalıp liste fiyatı" %}
+      {% include "ArslanTakipApp/yudaOfferField.html" with field=row.die_price label="Kalıp teklif fiyatı" %}
+      {% include "ArslanTakipApp/yudaOfferField.html" with field=row.bolster_list_price label="Bolster liste fiyatı" %}
+      {% include "ArslanTakipApp/yudaOfferField.html" with field=row.bolster_price label="Bolster teklif fiyatı" %}
+      {% include "ArslanTakipApp/yudaOfferField.html" with field=row.currency label="Para birimi" %}
+      <div class="form-group col-6 col-md-4 col-xl-2">
+        <label class="small mb-1" for="{{ row.prefix }}-total">Toplam</label>
+        <output class="form-control form-control-sm bg-light font-weight-bold" id="{{ row.prefix }}-total" data-total></output>
+      </div>
+      <div class="form-group col-12">
+        <small class="d-block text-muted" data-price-warning></small>
+        <label class="small mb-1" for="{{ row.description.id_for_label }}">Açıklama</label>
+        {{ row.description }}{{ row.description.errors }}
+      </div>
+    </div>
+  </div>
+</div>

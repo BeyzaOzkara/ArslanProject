@@ -1,0 +1,65 @@
+<div class="table-responsive border rounded mb-3">
+  <table class="table table-sm mb-0 yuda-offer-table">
+    <caption class="sr-only">Teklifler ve revizyonlar</caption>
+    <thead class="thead-light">
+      <tr>
+        <th scope="col">#</th><th scope="col">Teklif No</th><th scope="col">Tarih</th>
+        <th scope="col">Kalıp Tipi</th><th scope="col">Çap (mm)</th><th scope="col">Paket Boyu (mm)</th>
+        <th scope="col">Figür</th><th scope="col">Bolster</th><th scope="col">Durum</th>
+        <th scope="col">Teklif</th><th scope="col">PDF</th><th scope="col">İşlemler</th>
+      </tr>
+    </thead>
+    {% for offer in offers %}
+    <tbody>
+      <tr{% if forloop.counter|divisibleby:2 %} class="yuda-offer-alt"{% endif %}>
+        <td>{{ forloop.counter }}</td>
+        <th scope="row">
+          <button type="button" class="btn btn-link btn-sm p-0 font-weight-bold collapsed"
+                  data-toggle="collapse" data-target="#yuda-offer-row-{{ offer.pk }}"
+                  aria-expanded="false" aria-controls="yuda-offer-row-{{ offer.pk }}">{{ offer.reference }}</button>
+        </th>
+        <td>{{ offer.created_at|date:"d.m.Y" }}</td>
+        {% with rows=offer.snapshot.rows %}
+          {% if rows|length == 1 %}
+            {% with row=rows.0 %}
+              <td>{{ row.kind|default:"—" }}</td><td>{{ row.diameter|default:"—" }}</td>
+              <td>{{ row.length|default:"—" }}</td><td>{{ row.figures|default:"—" }}</td>
+              <td>{% if row.bolster %}Var{% else %}Yok{% endif %}</td>
+            {% endwith %}
+          {% else %}
+            <td>{% if rows %}{{ rows|length }} kalıp{% else %}—{% endif %}</td>
+            <td>—</td><td>—</td><td>—</td><td>—</td>
+          {% endif %}
+        {% endwith %}
+        <td><span class="badge px-2 py-1 {% if offer.status == 'accepted' %}badge-success{% elif offer.status == 'rejected' %}badge-danger{% elif offer.status == 'waiting' or offer.status == 'sent' or offer.status == 'partial' %}badge-warning{% elif offer.status == 'ready' or offer.status == 'revised' %}badge-info{% else %}badge-secondary{% endif %}">{{ offer.get_status_display }}</span></td>
+        <td>{% include "ArslanTakipApp/yudaOfferTotals.html" with snapshot=offer.snapshot %}</td>
+        <td>{% if offer.snapshot %}
+          <a href="{% url 'ArslanTakipApp:yuda_offer_pdf' yuda.pk offer.pk %}" aria-label="{{ offer.reference }} PDF indir">
+            <i class="far fa-file-pdf text-danger mr-1" aria-hidden="true"></i>Teklif.pdf
+          </a>
+        {% else %}—{% endif %}</td>
+        <td>
+          <button type="button" class="btn btn-outline-primary btn-sm py-0 px-1 collapsed"
+                  data-toggle="collapse" data-target="#yuda-offer-row-{{ offer.pk }}" aria-expanded="false"
+                  aria-controls="yuda-offer-row-{{ offer.pk }}" aria-label="{{ offer.reference }} detay ve işlemler">
+            <i class="far fa-eye" aria-hidden="true"></i>
+          </button>
+        </td>
+      </tr>
+    </tbody>
+    <tbody>
+      <tr>
+        <td colspan="12" class="p-0 border-0">
+          <div class="collapse" id="yuda-offer-row-{{ offer.pk }}">
+            <div class="border-top p-3">
+              {% include "ArslanTakipApp/yudaOfferDetails.html" %}
+            </div>
+          </div>
+        </td>
+      </tr>
+    </tbody>
+    {% empty %}
+    <tbody><tr><td colspan="12" class="text-center text-muted py-3">Henüz teklif yok.</td></tr></tbody>
+    {% endfor %}
+  </table>
+</div>

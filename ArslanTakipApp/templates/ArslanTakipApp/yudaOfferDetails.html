@@ -1,0 +1,29 @@
+    <p>Beklenen aksiyon {{ offer.expected_action }}</p>
+    {% if offer.snapshot %}
+    <ul>{% for row, decision in offer.decision_rows %}
+      <li>{{ row.drawing }} · {{ row.kind }} · Ø{{ row.diameter }} × {{ row.length }} mm · {{ row.figures }} figür · {{ row.total }} {% firstof row.currency offer.snapshot.currency %} ·
+        {% if decision == 'accept' %}Kabul{% elif decision == 'reject' %}Ret{% else %}Karar bekliyor{% endif %}</li>
+    {% endfor %}</ul>
+    {% endif %}
+    {% for key, label in offer.actions %}
+    <form method="post" action="{% url 'ArslanTakipApp:yuda_offers' yuda.pk %}" class="mb-2">
+      {% csrf_token %}<input type="hidden" name="offer" value="{{ offer.pk }}">
+      {% if key == 'question' or key == 'revision' or key == 'answer' or key == 'comment' %}
+      <label> {{ label }} <input name="note" maxlength="2000" required></label>
+      {% elif key == 'decision' %}
+      {% for row, decision in offer.decision_rows %}
+      <label class="d-block">{{ row.drawing }}
+        <select name="decision_{{ row.id }}">
+          <option value="">Bekliyor</option>
+          <option value="accept" {% if decision == 'accept' %}selected{% endif %}>Kabul</option>
+          <option value="reject" {% if decision == 'reject' %}selected{% endif %}>Ret</option>
+        </select>
+      </label>
+      {% endfor %}
+      {% endif %}
+      <button class="btn btn-sm {% if key == 'cancel' or key == 'discard' %}btn-outline-danger{% else %}btn-outline-primary{% endif %}" name="action" value="{{ key }}">{{ label }}</button>
+    </form>
+    {% endfor %}
+    {% for comment in offer.comments %}
+    <p><strong>{{ comment.actor.get_full_name|default:comment.actor.username }}</strong> · {{ comment.created_at }}<br>{{ comment.note|linebreaksbr }}</p>
+    {% endfor %}

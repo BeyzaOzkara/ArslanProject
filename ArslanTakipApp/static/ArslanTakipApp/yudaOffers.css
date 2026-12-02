@@ -1,0 +1,92 @@
+.yuda-offer-toggle:focus-visible {
+    outline: 2px solid #1769c7;
+    outline-offset: -2px;
+}
+
+.yuda-offer-toggle[aria-expanded="true"] .yuda-offer-chevron {
+    transform: rotate(180deg);
+}
+
+.yuda-offer-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: .75rem;
+    padding: .75rem 1.25rem;
+}
+
+.yuda-offer-stat {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .75rem;
+    min-height: 3.5rem;
+    padding: .375rem;
+    border-radius: .5rem;
+    color: #17202e;
+    font-size: .875rem;
+}
+
+.yuda-offer-stat i,
+.yuda-offer-stat strong {
+    font-size: 1.25rem;
+    color: var(--offer-stat-accent);
+}
+
+.yuda-offer-stat strong {
+    display: block;
+    line-height: 1.15;
+}
+
+.yuda-offer-stat-total {
+    --offer-stat-accent: #354253;
+    background: #edf0f3;
+}
+
+.yuda-offer-stat-approved {
+    --offer-stat-accent: #136a29;
+    background: #e4f5e7;
+}
+
+.yuda-offer-stat-rejected {
+    --offer-stat-accent: #b51c22;
+    background: #fbeaea;
+}
+
+.yuda-offer-stat-pending {
+    --offer-stat-accent: #855900;
+    background: #fbf3df;
+}
+
+.yuda-offer-table > thead > tr > th,
+.yuda-offer-table > tbody > tr > th,
+.yuda-offer-table > tbody > tr > td {
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.yuda-offer-table .collapse,
+.yuda-offer-table .collapsing {
+    white-space: normal;
+}
+
+.yuda-offer-alt {
+    background: #f6f8fa;
+}
+
+.yuda-candidate .form-group {
+    margin-bottom: .625rem;
+}
+
+.yuda-candidate .errorlist {
+    margin: .25rem 0 0;
+    padding-left: 0;
+    list-style: none;
+    color: #b51c22;
+    font-size: .8125rem;
+}
+
+@media (max-width: 575.98px) {
+    .yuda-offer-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

@@ -2,11 +2,6 @@ from collections import Counter, OrderedDict, defaultdict
 import csv
 import logging
 import os
-# , tempfile, io
-# from django.views.decorators.csrf import csrf_exempt
-# from openpyxl import load_workbook
-# from django.contrib.staticfiles import finders
-# from openpyxl.styles import Alignment
 import re
 import datetime
 import concurrent.futures
@@ -22,6 +17,7 @@ from django.apps import apps
 from django.conf import settings
 from django.http import HttpResponse, HttpResponseBadRequest, HttpResponseRedirect, JsonResponse, FileResponse, Http404
 from django.shortcuts import get_object_or_404, redirect, render
+from .yuda_offers import list_summaries, offer_detail_context
 from django.urls import reverse, reverse_lazy
 from django.views import View, generic
 from django.contrib.auth.decorators import login_required, permission_required
@@ -31,7 +27,6 @@ from django.contrib.auth.mixins import PermissionRequiredMixin, LoginRequiredMix
 from django.contrib.auth.views import PasswordChangeView, PasswordChangeDoneView, PasswordResetView
 from django.contrib.messages.views import SuccessMessageMixin
 from django.utils import timezone
-import urllib3
 from .models import BilletDepoTransfer, HammaddeBilletCubuk, HammaddeBilletStok, HammaddePartiListesi, LastCheckedUretimRaporu, Location, Hareket, KalipMs, DiesLocation, PlcData, \
     PresUretimRaporu, ProfilMs, Sepet, SiparisList, EkSiparis, LivePresFeed, TestereDepo, UretimBasilanBillet, YudaOnay, Parameter, UploadFile, YudaForm, Comment, Notification, EkSiparisKalip, YudaOnayDurum, PresUretimTakip, \
     QRCode, KartDagilim, KalipMuadil, Yuda, MusteriFirma, KaliphaneIsEmri, DieInfo, TransitTransfer, TransferMessage
@@ -48,9 +43,6 @@ from django.db.models.functions import Cast, Replace, Coalesce
 from django.db import transaction, IntegrityError
 from channels.layers import get_channel_layer
 from asgiref.sync import async_to_sync
-# from aes_cipher import *
-# from Crypto.Cipher import AES
-# from Crypto.Util.Padding import pad, unpad
 import locale
 from .forms import PasswordChangingForm, PasswordResettingForm
 from .dxfsvg import dxf_file_area_calculation
@@ -1285,8 +1277,11 @@ def qrKalite_deneme(request):
 
     return response
 
+@login_required
 def notif(request, id):
-    n = Notification.objects.get(id = id)
+    n = get_object_or_404(Notification, id=id, user=request.user)
+    if n.subject == 'YUDA Teklif':
+        return redirect('ArslanTakipApp:yuda_offers', yuda_id=n.where_id)
     s = n.subject
     if s == "Yeni YUDA" or s == "Yeni YUDA Yorum":
         return HttpResponseRedirect(f"/yudaDetail/{n.where_id}")
@@ -3165,7 +3160,9 @@ def yudas_list(request):
     filtered_yudas = y.values()
     yudaList = list(filtered_yudas[offset:limit])
 
+    offer_summaries = list_summaries([row['id'] for row in yudaList])
     for o in yudaList:
+        o['offer_summary'] = offer_summaries.get(o['id'], {})
         o['Tarih'] = format_date_time(o['Tarih'])
         # Last comment time: show only the most recent comment the current user can see
         last_visible_time = get_last_visible_comment_time(o['id'], request.user)
@@ -3487,9 +3484,10 @@ def yuda_poll_context(user, yuda_id):
 
 @login_required
 def yudaDetail(request, yId):
-    yudaD = YudaForm.objects.filter(id=yId)
-    
-    if yudaD.exists() and yudaD[0].Silindi:
+    yuda_object = get_object_or_404(YudaForm, pk=yId)
+    yudaD = YudaForm.objects.filter(id=yuda_object.pk)
+
+    if yuda_object.Silindi:
         return render(request, 'ArslanTakipApp/yuda_error_page.html', {
             'error_message': 'Bu Yuda kaydı silinmiş ve artık kullanılamaz.'
         })
@@ -3518,7 +3516,7 @@ def yudaDetail(request, yId):
 
     kalip_onay = False #satis_onay and kaliphane_grup and kaliphane_onay
     # return render(request, 'ArslanTakipApp/yudaDetail.html', {'yuda_json':data, 'data2':formatted_data2, 'files_json':files, 'comment_json':comments, 'onay':onayCount, 'ret': retCount, **yuda_poll_context(request.user, yId)})
-    return render(request, 'ArslanTakipApp/yudaDetail.html', {'yuda_json':data, 'files_json':files, 'comment_json':comments, 'onay':onayCount, 'ret': retCount, **yuda_poll_context(request.user, yId), 'kalip_onay':kalip_onay})
+    return render(request, 'ArslanTakipApp/yudaDetail.html', {'yuda_json':data, 'files_json':files, 'comment_json':comments, 'onay':onayCount, 'ret': retCount, **yuda_poll_context(request.user, yId), **offer_detail_context(request.user, yuda_object), 'kalip_onay':kalip_onay})
 
 def yudaDetail_kalipno(request):
     kalip_no = request.POST.get('kalip_no')
@@ -3538,6 +3536,7 @@ def yudaDetail_kalipno(request):
 
 @login_required
 def yudaDetail2(request, yId):
+    yuda_object = get_object_or_404(YudaForm, pk=yId)
     #veritabanından yuda no ile ilişkili dosyaların isimlerini al
     yudaFiles = getFiles("YudaForm", yId)
     files = json.dumps(list(yudaFiles), sort_keys=True, indent=1, cls=DjangoJSONEncoder)
@@ -3563,7 +3562,7 @@ def yudaDetail2(request, yId):
     retCount = YudaOnay.objects.filter(Yuda_id=yId, OnayDurumu=False).count()
     formatted_data2 = json.dumps(formatted_data, sort_keys=True, indent=1, cls=DjangoJSONEncoder)
     svgData = json.dumps(svgData, sort_keys=True, indent=1, cls=DjangoJSONEncoder)
-    return render(request, 'ArslanTakipApp/yudaDetail2.html', {'yuda_json':data, 'svgData': svgData, 'data2':formatted_data2, 'files_json':files, 'comment_json':comments, 'onay':onayCount, 'ret': retCount, **yuda_poll_context(request.user, yId)})
+    return render(request, 'ArslanTakipApp/yudaDetail2.html', {'yuda_json':data, 'svgData': svgData, 'data2':formatted_data2, 'files_json':files, 'comment_json':comments, 'onay':onayCount, 'ret': retCount, **yuda_poll_context(request.user, yId), **offer_detail_context(request.user, yuda_object)})
 
 @transaction.atomic
 def yudaDetailComment(request):
@@ -4108,6 +4107,11 @@ def notifications_all(request):
             n['message'] = y.MusteriFirmaAdi + n['message'].split("..")[1]
             n['CizimNo'] = y.CizimNo
             yudaNoti.append(n)
+        elif n['subject'] == 'YUDA Teklif':
+            yuda = YudaForm.objects.filter(pk=n['where_id']).first()
+            if yuda:
+                n['CizimNo'] = yuda.CizimNo
+                yudaNoti.append(n)
         elif n['subject'] == "Yeni YUDA Yorum":
             c = Comment.objects.filter(Kullanici_id=n['new_made_by_id'], FormModel='YudaForm', FormModelId=n['where_id']).latest('Tarih')
             cleaned_message = re.sub(r'<p>\s*<br>\s*</p>', '', c.Aciklama)

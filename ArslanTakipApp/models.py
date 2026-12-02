@@ -348,6 +348,8 @@ class SiparisList(models.Model):
     KartAktif = models.IntegerField(null=True)
     SiparisTamam = models.CharField(null=True)
     SiparisDurum = models.CharField(null=True)
+    SiparisKg = models.FloatField(null=True, verbose_name="Sipariş Kg (sonradaneklendi)")
+    SiparisAdet = models.FloatField(null=True)
     GirenKg = models.FloatField(null=True, verbose_name="Sipariş Kg")
     GirenAdet = models.FloatField(null=True)
     Kg = models.FloatField(null=True, verbose_name="Kalan Kg")
@@ -893,3 +895,6 @@ class UretimPartiAnaliz(models.Model):
     class Meta:
         managed = False
         db_table = 'View095_UretimPartiAnaliz'
+
+# Register the YUDA offer models with this Django app.
+from .yuda_offer_models import (BolsterCatalogPrice, BolsterSize, DieCandidate, DieCatalogPrice, DieSize, YudaOffer, YudaOfferEvent)

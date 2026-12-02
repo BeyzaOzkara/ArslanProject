@@ -1,0 +1,447 @@
+75 SAYILI DÜZENLEME - Revizyon 2
+Motosiklet ve mopedler için havalı lastiklerin onayına ilişkin yeknesak hükümler
+7 Eylül 2010
+E/ECE/324/Rev.1/Add.74/Rev.2
+E/ECE/TRANS/505/Rev.1/Add.74/Rev.2
+
+Tekerlekli Araçlar ile Tekerlekli Araçlara Takılabilen ve/veya Bu Araçlarda Kullanılabilen Aksam ve Parçalar için Yeknesak Teknik Kuralların Kabulü ve Bu Kurallar Temelinde Verilen Onayların Karşılıklı Tanınması Koşullarına İlişkin Anlaşma*
+(16 Ekim 1995 tarihinde yürürlüğe giren değişiklikleri içeren Revizyon 2)
+İlave 74: 75 sayılı Düzenleme - Revizyon 2
+İçerdiği değişiklikler:
+7 Kasım 1997 tarihli C.N.432.1997.TREATIES-102 sayılı depoziter bildiriminde belirtilen, Düzenlemenin Revizyon 1'ine ilişkin Düzeltme 1.
+Düzenlemenin ilk metnine Ek 8: yürürlük tarihi 7 Mayıs 1998.
+Düzenlemenin ilk metnine Ek 9: yürürlük tarihi 7 Şubat 1999.
+Düzenlemenin ilk metnine Ek 10: yürürlük tarihi 5 Aralık 2001.
+Düzenlemenin ilk metnine Ek 11: yürürlük tarihi 16 Temmuz 2003.
+15 Temmuz 2005 tarihli C.N.555.2005.TREATIES-1 sayılı depoziter bildiriminde belirtilen, Düzenlemenin Revizyon 1'ine ilişkin Düzeltme 2.
+Düzenlemenin ilk metnine Ek 12: yürürlük tarihi 3 Şubat 2008.
+Düzenlemenin ilk metnine Ek 13: yürürlük tarihi 24 Ekim 2009.
+BİRLEŞMİŞ MİLLETLER
+* Anlaşmanın önceki adı: 20 Mart 1958 tarihinde Cenevre'de yapılan, Motorlu Araç Aksam ve Parçalarının Onayına İlişkin Yeknesak Koşulların Kabulü ve Onayın Karşılıklı Tanınmasına İlişkin Anlaşma.
+Çeviri notu: Bu belge, sağlanan 2010 tarihli metnin Türkçe çevirisidir. Lastik üzerindeki zorunlu işaretler ve teknik kodlar özgün biçimlerinde korunmuştur.
+===2
+Bu sayfa özgün belgede boştur.
+===3
+İÇİNDEKİLER
+75 sayılı Düzenleme: Motosiklet ve mopedler için havalı lastiklerin onayına ilişkin yeknesak hükümler
+1. Kapsam - 4
+2. Tanımlar - 4
+3. İşaretlemeler - 9
+4. Onay başvurusu - 10
+5. Onay - 11
+6. Gereklilikler - 12
+7. Havalı lastik tipinin değiştirilmesi ve onayın genişletilmesi - 14
+8. Üretimin uygunluğu - 15
+9. Üretimin uygun olmaması durumunda uygulanacak yaptırımlar - 15
+10. Üretimin kesin olarak durdurulması - 15
+11. Onay deneylerini yürüten teknik servislerin ve idari birimlerin ad ve adresleri - 16
+Ekler
+1. 75 sayılı Düzenleme uyarınca bir motosiklet ve moped havalı lastik tipine ilişkin onay, onayın genişletilmesi, reddi, geri alınması veya üretimin kesin olarak durdurulması bildirimi - 18
+2. Onay işaretinin düzeni - 20
+3. Lastik işaretlemelerinin düzeni: Bu Düzenlemenin yürürlüğe girmesinden sonra piyasaya sunulan lastik tiplerinde bulunacak işaretleme örneği - 21
+4. Yük kapasitesi endeksi/azami kütle karşılıkları - 22
+5. Lastik boyut gösterimi ve boyutları - 24
+6. Havalı lastiklerin ölçülme yöntemi - 34
+7. Yük/hız performans deneyleri prosedürü - 35
+8. Farklı hızlarda lastik yük kapasiteleri - 38
+9. Lastiklerin dinamik büyümesi için deney prosedürü - 39
+Sayfa numaraları özgün belgeyle eşleştirilmiştir.
+===4
+1. Kapsam
+Bu Düzenleme L1, L2, L3, L4 ve L5 kategorisindeki araçlar için yeni havalı lastiklere uygulanır.
+Ancak yalnızca arazi kullanımına yönelik tasarlanmış ve "NHS" (Not for Highway Service: karayolunda kullanım için değildir) işareti taşıyan lastik tiplerine ve yalnızca yarışlar için tasarlanmış lastik tiplerine uygulanmaz.
+2. Tanımlar
+Bu Düzenlemenin amaçları bakımından:
+2.1. "Havalı lastik tipi", aşağıdaki temel özellikler bakımından birbirinden farklı olmayan havalı lastik kategorisidir:
+2.1.1. İmalatçı;
+2.1.2. Lastik boyut gösterimi;
+2.1.3. Kullanım kategorisi (normal: normal karayolu kullanımı; özel: yol ve arazi gibi özel uygulamalar; kar; moped);
+2.1.4. Yapı (diyagonal veya çapraz katlı, kuşaklı çapraz katlı, radyal);
+2.1.5. Hız kategorisi;
+2.1.6. Yük kapasitesi endeksi;
+2.1.7. Lastik en kesiti.
+2.2. "Havalı lastiğin yapısı", lastik karkasının teknik özellikleridir. Özellikle şu yapılar ayırt edilir:
+2.2.1. "Diyagonal" veya "çapraz katlı": Kat kordlarının topuklara kadar uzandığı ve sırtın orta çizgisine göre belirgin biçimde 90°'den küçük, birbirini izleyen zıt açılarla yerleştirildiği havalı lastik yapısıdır.[1]
+2.2.2. "Kuşaklı çapraz katlı": Karkasın, karkastakilere yakın zıt açılarla yerleştirilmiş, esasen uzamayan kord malzemesinden iki veya daha fazla tabakadan oluşan bir kuşakla sınırlandığı diyagonal lastik yapısıdır.
+2.2.3. "Radyal": Kat kordlarının topuklara kadar uzandığı ve sırtın orta çizgisine esasen 90° açıyla yerleştirildiği, karkasın esasen uzamayan çevresel bir kuşakla dengelendiği lastik yapısıdır.[1]
+2.2.4. "Takviyeli": Karkası, karşılık gelen normal lastiğin karkasından daha dayanıklı olan lastik yapısıdır.
+2.3. "Topuk", janta oturacak ve lastiği jant üzerinde tutacak şekil ve yapıya sahip lastik bölümüdür.[2]
+[1] 54 sayılı Düzenleme için de geçerlidir.
+[2] İlavedeki açıklayıcı şekle bakınız.
+===5
+2.4. "Kord", lastikteki katların dokusunu oluşturan ipliklerdir.[2]
+2.5. "Kat", kauçuk kaplı paralel kordlardan oluşan tabakadır.[2]
+2.6. "Karkas", sırt ve kauçuk yanaklar dışında kalan, lastik şişirildiğinde yükü taşıyan lastik bölümüdür.[2]
+2.7. "Sırt", zeminle temas eden, karkası mekanik hasara karşı koruyan ve zemine tutunmaya katkıda bulunan lastik bölümüdür.[2]
+2.8. "Yanak", sırt ile jant flanşının kapatması öngörülen alan arasında kalan lastik bölümüdür.[2]
+2.9. "Sırt oluğu", sırt desenindeki bitişik iki kaburga veya blok arasındaki boşluktur.[2]
+2.10. "Ana oluk", sırtın merkez bölgesindeki geniş oluklardır.
+2.11. "Kesit genişliği (S)", şişirilmiş bir lastiğin yanaklarının dış yüzeyleri arasındaki doğrusal uzaklıktır; yazı ve işaretler, süslemeler veya koruyucu bant ve kaburgalardan kaynaklanan çıkıntılar dahil değildir.[2]
+2.12. "Toplam genişlik", şişirilmiş bir lastiğin yanaklarının dış yüzeyleri arasındaki, yazı ve işaretler, süslemeler ve koruyucu bant veya kaburgalar dahil doğrusal uzaklıktır.[2] Sırtı kesit genişliğinden daha geniş lastiklerde toplam genişlik sırt genişliğine karşılık gelir.
+2.13. "Kesit yüksekliği (H)", lastiğin dış çapı ile nominal jant çapı arasındaki farkın yarısına eşit uzaklıktır.[2]
+2.14. "Nominal en-boy oranı (Ra)", aynı birimlerle ifade edilen kesit yüksekliği (H) sayısının nominal kesit genişliği (S1) sayısına bölünmesiyle elde edilen değerin yüz katıdır.
+2.15. "Dış çap (D)", şişirilmiş yeni bir havalı lastiğin toplam çapıdır.[2]
+2.16. "Lastik boyut gösterimi", aşağıdakileri belirten gösterimdir:
+2.16.1. Bu Düzenlemenin Ek 5 tablolarının ilk sütununda boyut gösterimi verilen lastik tipleri dışında, mm olarak ifade edilmesi gereken nominal kesit genişliği (S1);
+2.16.2. Ek 5 tablolarının ilk sütununda boyut gösterimi verilen bazı lastik tipleri dışında, nominal en-boy oranı;
+2.16.3. Jantın nominal çapını gösteren ve kodla (100'den küçük sayılar) veya milimetreyle (100'den büyük sayılar) ifade edilen çapa karşılık gelen geleneksel "d" sayısı.
+[2] İlavedeki açıklayıcı şekle bakınız.
+===6
+2.16.3.1. "d" simgesinin kodla gösterildiği durumlarda milimetre karşılıkları:
+Kod / d (mm): 4 / 102; 5 / 127; 6 / 152; 7 / 178; 8 / 203; 9 / 229; 10 / 254; 11 / 279; 12 / 305; 13 / 330; 14 / 356; 15 / 381; 16 / 406; 17 / 432; 18 / 457; 19 / 483; 20 / 508; 21 / 533; 22 / 559; 23 / 584.
+2.17. "Nominal jant çapı (d)", lastiğin takılmak üzere tasarlandığı jantın çapıdır.[2]
+2.18. "Jant", lastik ve iç lastik birleşiminin veya iç lastiksiz lastiğin, topuklarının üzerine oturduğu taşıyıcıdır.[2]
+2.18.1. "Lastik-jant montaj konfigürasyonu", lastiğin takılmak üzere tasarlandığı jant tipidir. Standart dışı jantlarda bu durum lastik üzerindeki bir simgeyle belirtilir.
+2.19. "Teorik jant", genişliği lastiğin nominal kesit genişliğinin X katına eşit olacak janttır. X değeri lastik imalatçısı tarafından belirtilir.
+2.20. "Ölçüm jantı", boyut ölçümleri için lastiğin takılması gereken janttır.
+2.21. "Deney jantı", deney için lastiğin takılması gereken janttır.
+2.22. "Parça kopması", sırttan kauçuk parçalarının kopmasıdır.
+2.23. "Kord ayrılması", kordların kauçuk kaplamalarından ayrılmasıdır.
+2.24. "Kat ayrılması", birbirine bitişik katların ayrılmasıdır.
+2.25. "Sırt ayrılması", sırtın karkastan ayrılmasıdır.
+[2] İlavedeki açıklayıcı şekle bakınız.
+===7
+2.26. "Yük kapasitesi endeksi", lastik imalatçısının belirttiği işletme koşullarına göre, lastiğin hız simgesine karşılık gelen hızda taşıyabileceği azami yükle ilişkili sayıdır. Endeksler ve karşılık gelen yükler Ek 4'te verilmiştir.
+2.27. "Farklı hızlarda lastik yük kapasiteleri tablosu", nominal hız kategorisi endeksine karşılık gelenden farklı hızlarda kullanılan lastiğin yük değişimlerini, yük kapasitesi ve nominal hızdaki kapasite endekslerine atıfla gösteren Ek 8 tablosudur.
+2.28. "Hız kategorisi":
+2.28.1. Madde 2.28.2 tablosunda gösterilen hız kategorisi simgesiyle ifade edilen hızlardır.
+2.28.2. Hız kategorileri aşağıdaki gibidir:
+Simge / karşılık gelen hız (km/h): B / 50; F / 80; G / 90; J / 100; K / 110; L / 120; M / 130; N / 140; P / 150; Q / 160; R / 170; S / 180; T / 190; U / 200; H / 210; V / 240; W / 270.
+2.28.3. Azami 240 km/h üzerindeki hızlara uygun lastikler, lastik boyut gösterimi içinde, yapı işaretinin (madde 3.1.3) önüne konulan "V" veya "Z" harf kodlarıyla tanımlanır (bkz. madde 2.33.3).
+2.29. "Kar lastiği", sırt deseni ve yapısı, çamurda ve taze veya eriyen karda normal yol lastiğinden daha iyi performans sağlamak üzere tasarlanmış lastiktir. Kar lastiğinin sırt deseni genellikle normal yol lastiğine göre daha geniş aralıklarla yerleştirilmiş oluk (kaburga) ve/veya dolu blok elemanlarından oluşur.
+===8
+2.30. "MST", yol ve arazi kullanımına uygun "çok amaçlı lastik" anlamına gelir.
+2.31. "Moped lastiği", mopedler (L1 ve L2 kategorileri) için tasarlanmış lastiktir.
+2.32. "Motosiklet lastiği", öncelikle motosikletler (L3, L4 ve L5 kategorileri) için tasarlanmış lastiktir. Bununla birlikte mopedlere (L1 ve L2) ve hafif römorklara (O1 kategorisi) da takılabilir.
+2.33. "Azami yük değeri", lastiğin taşıması için belirlenen azami kütledir.
+2.33.1. 130 km/h ve altındaki hızlarda azami yük değeri; lastiğin hız kategorisi simgesi ve takıldığı aracın hız kapasitesi dikkate alınarak, "Hıza bağlı yük kapasitesi değişimi" tablosunda (bkz. madde 2.27) belirtilen, ilgili yük kapasitesi endeksine ait değerin yüzdesini aşamaz.
+2.33.2. 130 km/h üzerindeki ve 210 km/h'yi aşmayan hızlarda azami yük değeri, lastiğin yük kapasitesi endeksine karşılık gelen kütleyi aşamaz.
+2.33.3. 210 km/h üzerindeki ve 270 km/h'yi aşmayan hızlarda azami yük değeri; lastiğin hız kategorisi simgesi ve takılacağı aracın azami tasarım hızı dikkate alınarak aşağıda belirtilen yüzdeleri aşamaz:
+Azami hız (km/h) / V kategorisi azami yük (%) / W kategorisi azami yük (%):
+210 / 100 / 100
+220 / 95 / 100
+230 / 90 / 100
+240 / 85 / 100
+250 / (80)* / 95
+260 / (75)* / 85
+270 / (70)* / 75
+* Yalnızca boyut gösteriminde "V" harf koduyla tanımlanan lastiklere ve imalatçının belirttiği azami hıza kadar uygulanır.
+** W sütunu, boyut gösteriminde "Z" harf koduyla tanımlanan lastiklere de uygulanır.
+*** Ara hızlar için azami yük değerinin doğrusal enterpolasyonuna izin verilir.
+2.33.4. 270 km/h üzerindeki hızlarda azami yük değeri, lastiğin hız kapasitesine göre imalatçı tarafından belirtilen kütleyi aşamaz. 270 km/h ile imalatçının izin verdiği azami hız arasındaki ara hızlarda azami yük değerine doğrusal enterpolasyon uygulanır.
+===9
+3. İşaretlemeler
+3.1. Onaya sunulan havalı lastiklerin en az bir yanağında aşağıdaki işaretler bulunmalıdır:
+3.1.1. Ticari ad veya marka;
+3.1.2. Madde 2.16'da tanımlanan lastik boyut gösterimi;
+3.1.3. Aşağıdaki şekilde yapı göstergesi:
+3.1.3.1. Diyagonal (çapraz katlı) lastiklerde işaret bulunmaması veya "D" harfi;
+3.1.3.2. Kuşaklı çapraz katlı lastiklerde jant çapı işaretinden önce "B" harfi; ayrıca "BIAS-BELTED" ibaresi eklenebilir;
+3.1.3.3. Radyal lastiklerde jant çapı işaretinden önce "R" harfi; ayrıca "RADIAL" ibaresi eklenebilir;
+3.1.4. Madde 2.28.2'deki simgeyle lastiğin hız kategorisi;
+3.1.5. Madde 2.26'da tanımlanan yük kapasitesi endeksi;
+3.1.6. İç lastiksiz kullanım için tasarlanmışsa "TUBELESS" ibaresi;
+3.1.7. Takviyeli lastikse "REINFORCED" veya "REINF" ibaresi;
+3.1.8. İlk iki rakamı üretim haftasını, son iki rakamı üretim yılını gösteren dört rakamlı üretim tarihi. Bu işaret yalnızca bir yanağa konulabilir;
+3.1.9. Kar lastiklerinde "M + S", "M.S" veya "M & S" ibaresi. Alternatif olarak "DP" (Dual Purpose: çift amaçlı) ibaresine izin verilir;
+3.1.10. Çok amaçlı lastiklerde "MST" ibaresi;
+3.1.11. Moped lastiklerinde "MOPED" (veya "CYCLOMOTEUR" ya da "CICLOMOTORE") ibaresi;
+3.1.12. Standart konfigürasyondan farklı olduğunda, madde 2.16.3'teki jant çapı işaretinin hemen ardından lastik-jant montaj konfigürasyonu tanımlaması.
+Çapı kod 13'e (330 mm) veya daha büyüğüne karşılık gelen jantlara takılacak lastiklerde bu ibare "M/C" olmalıdır. Bu gereklilik Ek 5 tablolarında yer alan lastik boyutlarına uygulanmaz.
+3.1.13. 240 km/h üzerindeki hızlara uygun lastiklerde, yapı göstergesinden önce uygun "V" veya "Z" harf kodu bulunmalıdır (bkz. maddeler 2.33.3 ve 3.1.3).
+3.1.14. Sırasıyla 240 km/h veya 270 km/h üzerindeki hızlara uygun lastiklerde; sırasıyla 210 km/h veya 240 km/h hızında geçerli yük kapasitesi endeksi (madde 3.1.5) ile referans hız kategorisi simgesi (madde 3.1.4) aşağıdaki şekilde parantez içinde gösterilmelidir:
+===10
+Boyut gösteriminde "V" harf koduyla tanımlanan lastiklerde "V";
+Boyut gösteriminde "Z" harf koduyla tanımlanan lastiklerde "W".
+3.2. Lastiklerde Ek 2'de gösterilen onay işareti için yeterli yer bulunmalıdır.
+3.3. Ek 3'te lastik işaretleme örneği verilmiştir.
+3.4. Madde 3.1'deki işaretler ile madde 5.4'teki onay işareti, lastik üzerinde kalıplama yoluyla kabartma veya oyuk olarak oluşturulmalıdır. Açıkça okunabilir olmalıdır.
+4. Onay başvurusu
+4.1. Havalı lastik tipi için onay başvurusu, ticari ad veya marka sahibi ya da usulüne uygun yetkilendirilmiş temsilcisi tarafından yapılır. Başvuruda aşağıdakiler belirtilir:
+4.1.1. Madde 2.16'da tanımlanan lastik boyut gösterimi;
+4.1.2. Ticari ad veya marka;
+4.1.3. Kullanım kategorisi (normal, özel, kar veya moped);
+4.1.4. Yapı: diyagonal (çapraz katlı), kuşaklı çapraz katlı veya radyal;
+4.1.5. Hız kategorisi;
+4.1.6. Lastiğin yük kapasitesi endeksi;
+4.1.7. İç lastikle mi, iç lastiksiz mi kullanılacağı;
+4.1.8. Normal mi, takviyeli mi olduğu;
+4.1.9. Motosiklet türevlerine yönelik lastiklerin kat dayanım sayısı (bkz. Ek 5, Tablo 5);[3]
+4.1.10. Toplam boyutlar: toplam kesit genişliği ve toplam çap;
+4.1.11. Lastiğin takılabileceği jantlar;
+4.1.12. Ölçüm jantı ve deney jantı;
+4.1.13. Deney ve ölçüm basınçları;
+4.1.14. Madde 2.19'da belirtilen X katsayısı;
+4.1.15. Boyut gösteriminde "V" kodu bulunan ve 240 km/h üzerindeki hızlara uygun lastiklerde veya "Z" kodu bulunan ve 270 km/h üzerindeki hızlara uygun lastiklerde, imalatçının izin verdiği azami hız ve bu hızda izin verilen yük taşıma kapasitesi.
+[3] Bu Düzenlemeye Ek 8'in yürürlüğe girdiği tarihten itibaren bu lastiklere 75 sayılı Düzenleme kapsamında yeni onay verilmemelidir. Bu lastik boyutları artık 54 sayılı Düzenleme kapsamındadır.
+===11
+4.2. Onay başvurusuna, üçer nüsha olarak, lastiğin sırt desenini tanımlayan bir çizim veya temsili fotoğraf ile onaya sunulan tipte, ölçüm jantına takılmış şişirilmiş lastiğin ilgili boyutlarını (bkz. maddeler 6.1.1 ve 6.1.2) gösteren dış hat çizimi eklenir. Ayrıca yetkili makamın takdirine göre, onaylı deney laboratuvarının raporu veya lastik tipinin bir ya da iki numunesi sunulur. Üretim başladıktan sonra ve tip onayının verildiği tarihten en geç bir yıl içinde lastik yanağı ve sırtının çizim veya fotoğrafları sunulur.
+4.3. İmalatçının bir lastik serisi için tip onayına başvurması halinde, serideki her lastik tipine yük/hız deneyi yapılması gerekli sayılmaz. Onay makamının takdirine göre en olumsuz durum seçilebilir.
+5. Onay
+5.1. Bu Düzenleme uyarınca onaya sunulan havalı lastik, aşağıdaki madde 6 gerekliliklerini karşılıyorsa ilgili lastik tipine onay verilir.
+5.2. Onaylanan her tipe bir onay numarası verilir. İlk iki rakamı (Düzenlemenin ilk metni için şu anda 00), onayın verildiği tarihte Düzenlemeye yapılan en son önemli teknik değişiklikleri içeren değişiklik serisini gösterir. Aynı Akit Taraf bu numarayı başka bir havalı lastik tipine veremez.
+5.3. Bu Düzenleme uyarınca bir havalı lastik tipine onay verilmesi, onayın genişletilmesi, reddedilmesi veya geri alınması, Ek 1 örneğine uygun bir formla, Anlaşmanın bu Düzenlemeyi uygulayan Taraflarına bildirilir.
+5.3.1. 240 km/h üzerindeki hızlara uygun lastiklerde izin verilen azami hız ve ilgili yük değeri Ek 1'in 10. maddesinde belirtilir.
+5.4. Bu Düzenleme uyarınca onaylanan tipe uygun her havalı lastiğe, madde 3.1'deki işaretlere ek olarak, madde 3.2'de belirtilen alanda kolayca görülebilen, aşağıdaki unsurlardan oluşan uluslararası onay işareti konulur:
+===12
+5.4.1. Bir daire içinde "E" harfi ve ardından onayı veren ülkenin ayırt edici numarası;[4]
+5.4.2. Bu Düzenlemenin numarası, ardından "R" harfi, kısa çizgi ve tip onay numarası.
+5.5. Onay işareti açıkça okunabilir ve silinmez olmalıdır.
+5.6. Ek 2'de onay işaretinin düzenine örnek verilmiştir.
+6. Gereklilikler
+6.1. Lastiklerin boyutları
+6.1.1. Lastiğin kesit genişliği
+6.1.1.1. Kesit genişliği şu formülle elde edilir:
+S = S1 + K(A - A1)
+S: Ölçüm jantı üzerinde ölçülen, milimetre cinsinden kesit genişliği;
+S1: Lastik yanağındaki öngörülen lastik gösteriminde belirtilen, milimetre cinsinden nominal kesit genişliği;
+A: İmalatçının tanıtım belgesinde belirttiği ölçüm jantının milimetre cinsinden genişliği;
+A1: Teorik jantın milimetre cinsinden genişliği. A1, S1'in imalatçı tarafından belirtilen X katsayısıyla çarpımına eşit alınır;
+K: 0,4 olarak alınır.
+6.1.1.2. Bununla birlikte boyut gösterimi Ek 5 tablolarının ilk sütununda bulunan lastik tiplerinde, kesit genişliği için tabloda ilgili gösterimin karşısındaki değer kullanılabilir.
+[4] Ülke numaraları: 1 Almanya; 2 Fransa; 3 İtalya; 4 Hollanda; 5 İsveç; 6 Belçika; 7 Macaristan; 8 Çek Cumhuriyeti; 9 İspanya; 10 Sırbistan; 11 Birleşik Krallık; 12 Avusturya; 13 Lüksemburg; 14 İsviçre; 15 boş; 16 Norveç; 17 Finlandiya; 18 Danimarka; 19 Romanya; 20 Polonya; 21 Portekiz; 22 Rusya Federasyonu; 23 Yunanistan; 24 İrlanda; 25 Hırvatistan; 26 Slovenya; 27 Slovakya; 28 Belarus; 29 Estonya; 30 boş; 31 Bosna-Hersek; 32 Letonya; 33 boş; 34 Bulgaristan; 35 boş; 36 Litvanya; 37 Türkiye; 38 boş; 39 Azerbaycan; 40 Eski Yugoslav Makedonya Cumhuriyeti; 41 boş; 42 Avrupa Birliği (onaylar üye devletlerce kendi ECE simgeleri kullanılarak verilir); 43 Japonya; 44 boş; 45 Avustralya; 46 Ukrayna; 47 Güney Afrika; 48 Yeni Zelanda; 49 Kıbrıs; 50 Malta; 51 Kore Cumhuriyeti; 52 Malezya; 53 Tayland; 54 ve 55 boş; 56 Karadağ; 57 boş; 58 Tunus. Sonraki numaralar, Anlaşmayı onaylama veya Anlaşmaya katılma tarih sırasına göre diğer ülkelere tahsis edilir ve Birleşmiş Milletler Genel Sekreteri tarafından Akit Taraflara bildirilir.
+===13
+6.1.2. Lastiğin dış çapı
+6.1.2.1. Lastiğin dış çapı şu formülle elde edilir:
+D = d + 2H
+D: Milimetre cinsinden dış çap;
+d: Madde 2.16.3'te tanımlanan geleneksel sayının milimetre cinsinden değeri;
+H: Milimetre cinsinden nominal kesit yüksekliği:
+H = S1 × 0,01 Ra
+S1 nominal kesit genişliği (mm), Ra nominal en-boy oranıdır. Tüm değerler, madde 3.4 gerekliliklerine uygun olarak lastiğin yanağındaki boyut gösteriminde belirtilen değerlerdir.
+6.1.2.2. Ancak boyut gösterimi Ek 5 tablolarının ilk sütununda bulunan lastik tiplerinde dış çap için, ilgili lastik gösteriminin karşısındaki tablo değeri kullanılabilir.
+6.1.3. Havalı lastiklerin ölçülme yöntemi
+Havalı lastiklerin boyutları Ek 6'daki prosedüre göre ölçülür.
+6.1.4. Lastik kesit genişliği şartları
+6.1.4.1. Lastiğin toplam genişliği, madde 6.1.1'e göre belirlenen S kesit genişliğinden küçük olabilir.
+6.1.4.2. Bu değer, Ek 5'te gösterilen değere kadar veya Ek 5'te bulunmayan boyutlarda aşağıdaki yüzdeler kadar aşılabilir:
+6.1.4.2.1. Normal kullanım ve kar kullanımı için:
+(a) Jant çapı kodu 13 ve üzeri: +%10;
+(b) Jant çapı kodu 12 ve altı: +%8.
+6.1.4.2.2. Sınırlı yol kullanımına uygun ve MST işaretli özel kullanım lastiklerinde: %25.
+6.1.5. Lastik dış çapı şartları
+6.1.5.1. Lastiğin dış çapı, Ek 5'teki Dmin ve Dmax sınırlarının dışında olamaz.
+6.1.5.2. Ek 5'te listelenmeyen boyutlarda dış çap şu formüllerden elde edilen Dmin ve Dmax sınırlarının dışında olamaz:
+Dmin = d + (2H × a)
+Dmax = d + (2H × b)
+H ve d, madde 6.1.2.1'de; a ve b sırasıyla maddeler 6.1.5.2.1 ve 6.1.5.2.2'de tanımlanmıştır.
+===14
+6.1.5.2.1. Normal karayolu lastikleri ve kar lastikleri için a:
+Jant çapı kodu 13 ve üzeri: 0,97; jant çapı kodu 12 ve altı: 0,93.
+Özel kullanım lastikleri için a: 1,00.
+6.1.5.2.2. Normal karayolu lastikleri için b:
+Jant çapı kodu 13 ve üzeri: 1,07; jant çapı kodu 12 ve altı: 1,10.
+Kar lastikleri ve özel kullanım lastikleri için b: 1,12.
+6.2. Yük/hız performans deneyi
+6.2.1. Havalı lastik, Ek 7'de açıklanan prosedüre göre yük/hız performans deneyine tabi tutulur.
+6.2.1.1. Boyut gösteriminde "V" kodu bulunan ve 240 km/h üzerindeki hızlara uygun veya "Z" kodu bulunan ve 270 km/h üzerindeki hızlara uygun lastik başvurularında (bkz. madde 4.1.15), bir lastiğe, lastik üzerinde parantez içinde işaretlenmiş yük ve hız koşullarında yukarıdaki yük/hız deneyi yapılır (bkz. madde 3.1.12). Aynı tipten ikinci bir lastiğe, varsa imalatçının azami olarak belirttiği yük ve hız koşullarında başka bir yük/hız deneyi yapılır (bkz. madde 4.1.15).
+6.2.2. Yük/hız deneyinden sonra sırt ayrılması, kat ayrılması, kord ayrılması, parça kopması veya kord kırılması göstermeyen lastik deneyi geçmiş sayılır.
+6.2.3. Yük/hız performans deneyinden en az altı saat sonra ölçülen dış çap, deney öncesinde ölçülen dış çaptan ±%3,5'ten fazla farklı olamaz.
+6.2.4. Deney sonunda ölçülen toplam genişlik, madde 6.1.4.2'de belirlenen değeri aşamaz.
+6.3. Lastiklerin dinamik büyümesi
+Ek 9, madde 1.1'de belirtilen ve yukarıdaki madde 6.2 uyarınca yük/hız performans gereklilikleri deneyini geçmiş lastikler, söz konusu ekteki prosedüre göre dinamik büyüme deneyine tabi tutulur.
+7. Havalı lastik tipinin değiştirilmesi ve onayın genişletilmesi
+7.1. Havalı lastik tipindeki her değişiklik, tipi onaylayan idari birime bildirilir. Bu birim:
+7.1.1. Değişikliklerin kayda değer olumsuz etki yaratmasının beklenmediğine ve her durumda lastiğin gerekliliklere uymayı sürdürdüğüne karar verebilir; veya
+===15
+7.1.2. Deneyleri yürüten teknik servisten yeni bir deney raporu isteyebilir.
+7.1.3. Lastik sırt desenindeki değişiklik, madde 6.2'deki deneyin tekrarlanmasını gerektirmez.
+7.1.4. Boyut gösteriminde "V" kodu bulunan ve 240 km/h üzerindeki hızlara uygun lastikler için (veya "Z" kodu bulunan ve 270 km/h üzerindeki hızlara uygun lastikler için), farklı azami hız ve/veya yüklerin belgelendirilmesi amacıyla onay genişletilebilir. Bunun için deneyleri yürüten teknik servis yeni azami hız ve yük değerine ilişkin yeni bir deney raporu sunmalıdır. Yeni yük/hız kapasiteleri Ek 1'in 9. maddesinde belirtilmelidir.
+7.2. Onayın teyidi veya reddi, değişiklikler belirtilerek, madde 5.3 prosedürüne göre Anlaşmanın bu Düzenlemeyi uygulayan Taraflarına bildirilir.
+7.3. Onayı genişleten yetkili makam, bu genişletme için düzenlenen her bildirim formuna bir sıra numarası verir.
+8. Üretimin uygunluğu
+Üretimin uygunluğuna ilişkin prosedürler, aşağıdaki gerekliliklerle birlikte Anlaşmanın İlave 2'sinde (E/ECE/324-E/ECE/TRANS/505/Rev.2) belirtilen prosedürlere uygun olmalıdır:
+8.1. Bu Düzenleme kapsamında onaylanmış lastikler, madde 6 gerekliliklerini karşılayarak onaylanan tipe uygun üretilecek şekilde imal edilir.
+8.2. Tip onayını veren makam, her üretim tesisinde uygulanan uygunluk kontrol yöntemlerini her zaman doğrulayabilir. Bu doğrulamaların normal sıklığı her tesis için iki yılda birdir.
+9. Üretimin uygun olmaması durumunda uygulanacak yaptırımlar
+9.1. Madde 8.1 gerekliliklerine uyulmaması veya seri üretimden alınan lastiklerin o maddede öngörülen deneyleri geçememesi halinde, bu Düzenleme uyarınca verilen onay geri alınabilir.
+9.2. Bu Düzenlemeyi uygulayan bir Anlaşma Tarafı daha önce verdiği onayı geri alırsa, Ek 1 örneğine uygun bildirim formuyla diğer uygulayıcı Akit Tarafları derhal bilgilendirir.
+10. Üretimin kesin olarak durdurulması
+Onay sahibi, bu Düzenleme uyarınca onaylanmış bir havalı lastik tipinin üretimini tamamen durdurursa, onayı veren makama bildirir. İlgili bildirimi alan makam,
+===16
+Ek 1 örneğine uygun bildirim formuyla, 1958 Anlaşmasının bu Düzenlemeyi uygulayan diğer Taraflarını bilgilendirir.
+11. Onay deneylerini yürüten teknik servislerin ve idari birimlerin ad ve adresleri
+11.1. Bu Düzenlemeyi uygulayan Anlaşma Tarafları; onay deneylerini yürüten teknik servislerin, onay veren idari birimlerin ve diğer ülkelerde düzenlenen onay, onayın genişletilmesi, reddi veya geri alınması formlarının gönderileceği idari birimlerin ad ve adreslerini Birleşmiş Milletler Sekretaryasına bildirir.
+11.2. Bu Düzenlemeyi uygulayan Anlaşma Tarafları, lastik imalatçılarının laboratuvarlarını kullanabilir. Kendi topraklarındaki deney laboratuvarlarını veya diğer Tarafın yetkili idari biriminin prosedüre önceden mutabakatı şartıyla, başka bir Anlaşma Tarafının topraklarındaki laboratuvarları onaylı laboratuvar olarak belirleyebilir.
+11.3. Bir Anlaşma Tarafı madde 11.2'yi uyguladığında, isterse deneylerde kendi seçtiği bir veya daha fazla kişiyle temsil edilebilir.
+===17
+İlave - Açıklayıcı şekil
+(Düzenlemenin 2. maddesine bakınız.)
+Şekildeki terimler: Tread = sırt; Tread grooves = sırt olukları; Cord = kord; Ply = kat; Carcass = karkas; Side wall = yanak; Rim = jant; Bead = topuk; Tyre section height (H) = lastik kesit yüksekliği (H); Outer diameter (D) = dış çap (D); Section width (S) = kesit genişliği (S); Overall width = toplam genişlik; Nominal diameter (d) = nominal çap (d).
+===18
+Ek 1 - Bildirim
+(Azami format: A4, 210 × 297 mm)
+Düzenleyen: İdarenin adı: ........................................
+Ülkenin ayırt edici numarası: ........ [1]
+75 sayılı Düzenleme uyarınca bir motosiklet ve moped havalı lastik tipi hakkında:[2]
+ONAY VERİLMESİ / ONAYIN GENİŞLETİLMESİ / ONAYIN REDDEDİLMESİ / ONAYIN GERİ ALINMASI / ÜRETİMİN KESİN OLARAK DURDURULMASI
+Onay No.: ................  Genişletme No.: ................
+1. Lastik tipi üzerinde bulunan imalatçı adı veya ticari marka(lar): ................
+2. İmalatçının lastik tipi tanımlaması: ................
+3. İmalatçının adı ve adresi: ................
+4. Varsa imalatçı temsilcisinin adı ve adresi: ................
+5. Kısa açıklama: ................
+5.1. Lastik boyut gösterimi: ................
+5.2. Kullanım kategorisi: normal/kar/özel/moped [2]: ................
+5.3. Yapı: diyagonal/kuşaklı çapraz katlı/radyal [2]: ................
+5.4. Hız kategorisi simgesi: ................
+5.5. Yük kapasitesi endeksi: ................
+6. Onay veya uygunluk doğrulaması için onaylanmış teknik servis ve varsa deney laboratuvarı: ................
+7. Bu servisin düzenlediği raporun tarihi: ................
+8. Bu servisin düzenlediği raporun numarası: ................
+[1] Onayı veren/genişleten/reddeden/geri alan ülkenin ayırt edici numarası (Düzenlemedeki onay hükümlerine bakınız).
+[2] Uygun olmayanları çiziniz.
+===19
+Ek 1 - Bildirim (devam)
+9. Varsa genişletme gerekçesi/gerekçeleri: ........................................
+10. Açıklamalar: ........................................
+11. Yer: ........................................
+12. Tarih: ........................................
+13. İmza: ........................................
+14. Bu bildirime, onayı veren idari birimlerde tutulan onay dosyasındaki belgelerin listesi eklenmiştir. Bu belgeler talep üzerine temin edilebilir.
+===20
+Ek 2 - Onay işaretinin düzeni
+a = 9 mm (en az)
+Yukarıdaki onay işareti, takıldığı havalı lastik tipinin, motosiklet ve mopedler için 75 sayılı Düzenleme uyarınca Hollanda'da (E4) 002439 onay numarasıyla onaylandığını gösterir. Onay numarasının ilk iki rakamı, onayın 75 sayılı Düzenlemenin ilk metninin gerekliliklerine göre verildiğini belirtir.
+Not: Onay numarası daireye yakın ve "E" harfinin üstünde, altında, solunda veya sağında olmalıdır. Onay numarasının rakamları "E" harfinin aynı tarafında bulunmalı ve aynı yöne bakmalıdır. Diğer simgelerle karışmayı önlemek için onay numaralarında Romen rakamları kullanılmamalıdır.
+===21
+Ek 3 - Lastik işaretlemelerinin düzeni
+Bu Düzenlemenin yürürlüğe girmesinden sonra piyasaya sunulan lastik tiplerinde bulunacak işaretleme örneği:
+100/80 B 18 53 S     TUBELESS     M + S
+2503                  b = en az 4 mm
+Bu işaretler aşağıdaki özelliklere sahip havalı lastiği tanımlar:
+• Nominal kesit genişliği 100;
+• Nominal en-boy oranı 80;
+• Kuşaklı çapraz katlı yapı;
+• Kod 18'e karşılık gelen 457 mm nominal jant çapı;
+• Ek 4'teki 53 yük endeksine karşılık gelen 206 kg yük kapasitesi;
+• S hız kategorisi (azami hız 180 km/h);
+• İç lastiksiz montaj ("TUBELESS");
+• 2003 yılının yirmi beşinci haftasında üretilmiş kar lastiği.
+Lastik gösterimini oluşturan işaretlerin konumu ve sırası şöyledir:
+(a) Nominal kesit genişliği, nominal en-boy oranı, varsa yapı tipi simgesi ve nominal jant çapından oluşan boyut gösterimi, örnekteki gibi bir arada olmalıdır: 100/80B18.
+(b) Yük endeksi ve hız kategorisi simgesi, boyut gösteriminin yakınında birlikte yer alır. Boyut gösterimini izleyebilir veya üstüne ya da altına yerleştirilebilir.
+(c) "TUBELESS", "REINFORCED" veya "REINF", "M + S", "MST" ve/veya "MOPED" (veya CYCLOMOTEUR ya da CICLOMOTORE) işaretleri boyut gösteriminden uzakta olabilir.
+(d) 240 km/h üzerindeki hızlara uygun lastiklerde, uygun "V" veya "Z" harf kodu yapı işaretinden önce bulunmalıdır (örneğin 140/60ZR18). Referans yük kapasitesi endeksi ve hız kategorisi simgesi, uygulanabildiği şekilde parantez içinde işaretlenmelidir (bkz. madde 3.1.12).
+===34
+Ek 6 - Havalı lastiklerin ölçülme yöntemi
+1. Lastik, madde 4.1.12 uyarınca imalatçının belirttiği ölçüm jantına takılır ve imalatçının belirttiği basınca şişirilir. Alternatif olarak şu şişirme basınçları kullanılabilir:
+Lastik türü / hız kategorisi / bar / kPa
+Standart / F, G, J, K, L, M, N, P, Q, R, S / 2,25 / 225
+Standart / T, U, H, V, W / 2,80 / 280
+Takviyeli / F'den P'ye; Q, R, S, T, U, H, V / 3,30 / 330
+Motosiklet türevleri [1], F'den M'ye / 4PR / 3,50 / 350
+Motosiklet türevleri [1], F'den M'ye / 6PR / 4,00 / 400
+Motosiklet türevleri [1], F'den M'ye / 8PR / 4,50 / 450
+Moped standart / B / 2,25 / 225
+Moped takviyeli / B / 2,80 / 280
+[1] Ek 8'in yürürlüğe girdiği tarihten itibaren bu lastiklere 75 sayılı Düzenleme kapsamında yeni onay verilmemelidir. Bu lastik boyutları artık 54 sayılı Düzenleme kapsamındadır.
+Diğer lastik türleri, lastik imalatçısının belirttiği basınca şişirilir.
+2. Jantına takılmış lastik en az 24 saat laboratuvar ortam sıcaklığında şartlandırılır.
+3. Basınç, yukarıdaki 1. maddede belirtilen değere yeniden ayarlanır.
+4. Toplam genişlik, koruyucu kaburga veya bantların kalınlığı dikkate alınarak, eşit aralıklı altı noktada kumpasla ölçülür. Elde edilen en yüksek ölçüm toplam genişlik olarak alınır.
+5. Dış çap, en büyük çevre ölçülüp elde edilen değerin π'ye (3,1416) bölünmesiyle belirlenir.
+===35
+Ek 7 - Yük/hız performans deneyleri prosedürü
+1. Lastiğin hazırlanması
+1.1. Yeni bir lastik, madde 4.1.12 uyarınca imalatçının belirttiği deney jantına takılır.
+1.2. Lastik aşağıdaki uygun basınca şişirilir:
+Deney şişirme basıncı: lastik türü / hız kategorisi / bar / kPa
+Standart / F, G, J, K / 2,50 / 250
+Standart / L, M, N, P / 2,50 / 250
+Standart / Q, R, S / 3,00 / 300
+Standart / T, U, H, V / 3,50 / 350
+Takviyeli / F, G, J, K, L, M, N, P / 3,30 / 330
+Takviyeli / Q, R, S, T, U, H, V / 3,90 / 390
+Motosiklet türevleri [1], F, G, J, K, L, M / 4PR / 3,70 / 370
+Motosiklet türevleri [1], F, G, J, K, L, M / 6PR / 4,50 / 450
+Motosiklet türevleri [1], F, G, J, K, L, M / 8PR / 5,20 / 520
+Moped standart / B / 2,50 / 250
+Moped takviyeli / B / 3,00 / 300
+[1] Ek 8'in yürürlüğe girdiği tarihten itibaren bu lastiklere 75 sayılı Düzenleme kapsamında yeni onay verilmemelidir. Bu lastik boyutları artık 54 sayılı Düzenleme kapsamındadır.
+240 km/h üzerindeki hızlar için deney basıncı 3,20 bar (320 kPa)'dır.
+Diğer lastik tipleri imalatçının belirttiği basınca şişirilir.
+1.3. İmalatçı gerekçelerini bildirerek, madde 1.2'dekilerden farklı deney şişirme basınçları kullanılmasını isteyebilir. Bu durumda lastik o basınca şişirilir.
+1.4. Lastik-tekerlek birleşimi deney odası sıcaklığında en az üç saat şartlandırılır.
+1.5. Lastik basıncı madde 1.2 veya 1.3'teki değere yeniden ayarlanır.
+===36
+Ek 7 - 2. Deney prosedürü
+2.1. Lastik-tekerlek birleşimi deney miline takılır ve çapı 1,70 m ±%1 veya 2,0 m ±%1 olan düzgün yüzeyli deney tamburunun dış yüzeyine bastırılır.
+2.2. Deney miline aşağıdakilerin %65'ine eşit yük uygulanır:
+2.2.1. H dahil H'ye kadar hız simgeli lastiklerde yük kapasitesi endeksine karşılık gelen azami yük değeri;
+2.2.2. "V" hız simgeli lastiklerde 240 km/h azami hıza karşılık gelen azami yük değeri (bkz. madde 2.33.3);
+2.2.3. "W" hız simgeli lastiklerde 270 km/h azami hıza karşılık gelen azami yük değeri (bkz. madde 2.33.3);
+2.2.4. 240 km/h (veya duruma göre 270 km/h) üzerindeki hızlara uygun lastiklerde imalatçının belirttiği azami hıza karşılık gelen azami yük değeri (bkz. madde 6.2.1.1).
+2.2.5. Moped lastiklerinde (B hız kategorisi), deney yükü 1,7 m çaplı tamburda %65, 2,0 m çaplı tamburda %67'dir.
+2.3. Deney boyunca lastik basıncı düzeltilmez; deney yükü sabit tutulur.
+2.4. Deney sırasında oda sıcaklığı 20 °C ile 30 °C arasında veya imalatçının kabul etmesi halinde daha yüksek sıcaklıkta tutulur.
+2.5. Deney aşağıdaki şekilde kesintisiz yürütülür:
+2.5.1. Sıfırdan başlangıç deney hızına ulaşmak için 20 dakika tanınır.
+2.5.2. Başlangıç deney hızı: 2,0 m çaplı tambur kullanıldığında, lastikteki hız kategorisi simgesine karşılık gelen hızdan (bkz. madde 2.28.2) 30 km/h düşük; 1,7 m çaplı tamburda 40 km/h düşüktür.
+2.5.2.1. Boyut gösteriminde "V" kodu bulunan, 240 km/h üzerindeki hızlara uygun lastiklerde (veya "Z" kodu bulunan, 270 km/h üzerindeki hızlara uygun lastiklerde) ikinci deneyde dikkate alınacak azami hız, imalatçının belirttiği azami hızdır (bkz. madde 4.1.15).
+2.5.3. Hız kademeleri: 10 km/h.
+2.5.4. Her hız kademesindeki deney süresi: 10 dakika.
+2.5.5. Toplam deney süresi: 1 saat.
+2.5.6. Azami deney hızı: 2,0 m çaplı tamburda lastik tipinin nominal azami hızı; 1,7 m çaplı tamburda bu hızdan 10 km/h düşük.
+2.5.7. Moped lastiklerinde (B hız kategorisi) deney hızı 50 km/h; 0'dan 50 km/h'ye çıkış süresi 10 dakika; bu hızdaki süre 30 dakika; toplam deney süresi 40 dakikadır.
+===37
+Ek 7 - Deney prosedürü (devam)
+2.6. Bununla birlikte, 240 km/h üzerindeki hızlara uygun lastiklerin en yüksek performansını değerlendirmek için ikinci deney yapılırsa şu prosedür uygulanır:
+2.6.1. Sıfırdan başlangıç deney hızına çıkmak için 20 dakika;
+2.6.2. Başlangıç deney hızında 20 dakika;
+2.6.3. Azami deney hızına çıkmak için 10 dakika;
+2.6.4. Azami deney hızında 5 dakika.
+3. Eşdeğer deneyler
+Yukarıda açıklanandan farklı bir deney kullanılırsa eşdeğerliği kanıtlanmalıdır.
+===38
+Ek 8 - Farklı hızlarda lastik yük kapasiteleri
+Yük taşıma kapasitesindeki değişim (%).
+Tablo grupları: Moped; jant çapı kodu 12 ve altı; jant çapı kodu 13 ve üzeri.
+Hız simgesi: B; J, K, L; J, K, L, M, N, P ve üzeri.
+Hız birimi: km/h. "See column J": J sütununa bakınız.
+===39
+Ek 9 - Lastiklerin dinamik büyümesi için deney prosedürü
+1. Kapsam ve uygulama alanı
+1.1. Bu deney prosedürü aşağıdaki maddeler 3.4.1 ve 4.1'de belirtilen lastiklere uygulanır.
+1.2. İzin verilen azami hızda merkezkaç kuvvetlerinin etkisiyle meydana gelen azami lastik büyümesini belirlemeyi amaçlar.
+2. Deney prosedürünün açıklaması
+2.1. Deney mili ve jant, tekerleğin topuk oturma yerinde ölçüldüğünde radyal salgının ±0,5 mm'den, yanal salgının ±0,5 mm'den küçük olmasını sağlayacak şekilde kontrol edilir.
+2.2. Dış hat belirleme cihazı
+Sırtın azami deformasyon noktasında, lastik en kesitinin dış hattını açıkça çizmeye veya lastik ekvatoruna dik bir zarf eğrisi oluşturmaya olanak veren herhangi bir cihazdır (ızgara yansıtıcısı, kamera, noktasal ışık kaynakları vb.).
+Cihaz bozulmayı en aza indirmeli ve çizilen dış hat ile gerçek lastik boyutları arasında sabit, bilinen bir K oranı sağlamalıdır. Lastik dış hattının tekerlek eksenine göre referanslandırılmasını mümkün kılmalıdır.
+2.3. Stroboskopla ölçülen lastik sırtı çevresel hızının, lastiğin ilgili azami hızından sapması ±%2'yi aşamaz.
+2.4. Başka bir deney prosedürü uygulanırsa bu prosedüre eşdeğer olduğu kanıtlanmalıdır.
+3. Deneyin yürütülmesi
+3.1. Deney sırasında oda sıcaklığı 20 °C ile 30 °C arasında veya imalatçının kabul etmesi halinde daha yüksek sıcaklıkta tutulur.
+3.2. Denenecek lastikler, Düzenlemenin Ek 7'sine göre yük/hız performans deneyini hiçbir kusur göstermeden geçmiş olmalıdır.
+3.3. Denenecek lastik, jantı ilgili standarda uygun olan bir tekerleğe takılır.
+3.4. Lastik şişirme basıncı (deney basıncı), aşağıdaki madde 3.4.1'deki değerlere ayarlanır.
+===40
+Ek 9 - Deneyin yürütülmesi (devam)
+3.4.1. Çapraz katlı ve kuşaklı çapraz katlı yapıdaki yol lastikleri:
+Hız kategorisi / lastik yapısı / deney basıncı (bar) / kPa
+P/Q/R/S / standart / 2,5 / 250
+T ve üzeri / standart / 2,9 / 290
+3.5. Lastik-tekerlek birleşimi, deney odasının sıcaklığında en az üç saat bekletilir.
+3.6. Bu şartlandırma süresinden sonra şişirme basıncı madde 3.4'teki değere yeniden ayarlanır.
+3.7. Lastik-jant birleşimi deney miline takılır ve serbestçe dönebildiğinden emin olunur. Lastik, lastik eksenine etki eden bir tahrik motoruyla veya bir deney tamburuna bastırılarak döndürülebilir.
+3.8. Birleşim kesintisiz hızlandırılır ve beş dakika içinde lastiğin azami hız kapasitesine ulaşılır.
+3.9. Dış hat belirleme cihazı yerleştirilir ve deney lastiği sırtının dönüşüne dik olduğu doğrulanır.
+3.10. Sırt yüzeyinin çevresel hızının, lastiğin azami hız kapasitesinin ±%2'si içinde olduğu kontrol edilir. Donanım en az beş dakika sabit hızda tutulur; ardından lastiğin azami deformasyon bölgesindeki en kesiti görüntülenir veya lastiğin zarf eğrisini aşmadığı kontrol edilir.
+===41
+Ek 9 - 4. Değerlendirme
+4.1. Takılmış lastik-tekerlek birleşimi için belirlenen sınır eğrisi (zarf eğrisi), aşağıdaki örnekteki gibi olmalıdır.
+Merkezkaç büyüme deneyi için zarf eğrisi
+SG = Kullanım sırasındaki azami toplam genişlik.
+(Ölçüm jantına göre jant genişliği kodundaki her 0,1 değişim için 1 mm değişir.)
+Hdyn = Merkezkaç yarıçapı - D/2.
+===42
+Ek 9 - Değerlendirme (devam)
+Düzenlemenin maddeler 6.1.4 ve 6.1.5 hükümlerine göre zarf eğrisi için aşağıdaki sınır değerleri belirlenmiştir:
+Hız kategorisi / Hdyn (mm), normal kullanım / Hdyn (mm), kar ve özel kullanım
+P/Q/R/S / H × 1,10 / H × 1,15
+T/U/H / H × 1,13 / H × 1,18
+210 km/h üzeri / H × 1,16 / -
+4.1.1. Zarf eğrisinin ana boyutları, gerektiğinde sabit K oranı dikkate alınarak ayarlanır (bkz. yukarıdaki madde 2.2).
+4.2. Azami hızda görüntülenen lastik dış hattı, lastik eksenleri esas alındığında zarf eğrisini aşamaz.
+4.3. Lastiğe başka deney uygulanmaz.
