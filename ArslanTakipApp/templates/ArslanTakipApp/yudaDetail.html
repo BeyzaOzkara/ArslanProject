@@ -13,7 +13,7 @@
 
 {% block stylesheets %}
   {% include 'adminlte/lib/_styles.html' %}
-  <link rel="stylesheet" href="{% static 'ArslanTakipApp/yudaOffers.css' %}">
+  {% block offer_styles %}{% endblock %}
   <!-- daterange picker -->
   <link rel="stylesheet" href="{% static 'admin-lte/plugins/daterangepicker/daterangepicker.css' %} ">
   <!-- Select2 -->
@@ -478,9 +478,7 @@ body{
 
   </div>
   
-  {% comment %}
-  {% include "ArslanTakipApp/yudaOfferPanel.html" %}
-  {% endcomment %}
+  {% block offer_panel %}{% endblock %}
   <!-- yorumlar -->
   <div class="card">
     <div class="card-header">

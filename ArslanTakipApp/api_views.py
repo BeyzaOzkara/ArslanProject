@@ -33,7 +33,7 @@ def require_agent_token(view_func):
 # (e.g. 'KalipMs') or by 'app_label.ClassName' (e.g. 'DMS.Document') to avoid clashes.
 DIES_MODELS = {
     'KalipMs', 'ProfilMs', 'PresUretimRaporu', 'SiparisList', 'MusteriFirma',
-    'TestereDepo', 'BilletDepoTransfer', 'HammaddePartiListesi', 'UretimBasilanBillet', 'UretimPartiAnaliz'
+    'TestereDepo', 'BilletDepoTransfer', 'HammaddePartiListesi', 'UretimBasilanBillet', 'UretimPartiAnaliz', 'SevkiyatPlanlama'
 }
 DMS_MODELS = {'EventData', 'IO_List', 'Recipe'}
 

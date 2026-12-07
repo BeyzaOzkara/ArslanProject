@@ -204,6 +204,116 @@ class SevkiyatRaporu(models.Model):
         managed = False
         db_table = 'View060_SevkiyatRaporu'
 
+class SevkiyatPlanlama(models.Model):
+    Kimlik = models.BigIntegerField(primary_key=True)
+    KartNo = models.BigIntegerField(null=True)
+
+    FirmaKodu = models.TextField(null=True, blank=True)
+    FirmaAdi = models.TextField(null=True, blank=True)
+    SiparisNo = models.TextField(null=True, blank=True)
+    MSiparisNo = models.TextField(null=True, blank=True)
+    ProfilNo = models.TextField(null=True, blank=True)
+    YuzeyOzelligi = models.TextField(null=True, blank=True)
+
+    Siparismm = models.FloatField(null=True)
+    KartTuru = models.TextField(null=True, blank=True)
+    KartAktif = models.IntegerField(null=True)
+    SiparisDurum = models.TextField(null=True, blank=True)
+    SiparisTamam = models.TextField(null=True, blank=True)
+    SonTermin = models.DateTimeField(null=True)
+    MiktarKontrolBirim = models.TextField(null=True, blank=True)
+
+    BulunduguYer = models.TextField(null=True, blank=True)
+    Rota = models.TextField(null=True, blank=True)
+    RotaSonu = models.TextField(null=True, blank=True)
+    RotaSira = models.IntegerField(null=True)
+
+    PlanlananMm = models.FloatField(null=True)
+    Mm = models.FloatField(null=True)
+    IslemTuru = models.TextField(null=True, blank=True)
+    GirenAdet = models.FloatField(null=True)
+    TashihAdet = models.FloatField(null=True)
+    TashihKg = models.FloatField(null=True)
+    Adet = models.FloatField(null=True)
+    Kg = models.FloatField(null=True)
+    StokAdet = models.FloatField(null=True)
+    StokKg = models.FloatField(null=True)
+
+    SatirTuru = models.TextField(null=True, blank=True)
+    FisKimlik = models.BigIntegerField(null=True)
+    FisKalemKimlik = models.BigIntegerField(null=True)
+    FisTarihi = models.DateTimeField(null=True)
+    GercekSevkTarihi = models.DateTimeField(null=True)
+    SevkEdildi = models.TextField(null=True, blank=True)
+    FisAdet = models.FloatField(null=True)
+    FisKg = models.FloatField(null=True)
+    KasaNo = models.TextField(null=True, blank=True)
+    SevkFirmaKodu = models.TextField(null=True, blank=True)
+    SevkFirmaAdi = models.TextField(null=True, blank=True)
+
+    ErpStokSatiri = models.BooleanField(null=True)
+    SonIstasyonMu = models.BooleanField(null=True)
+    TestereSonrasiMi = models.BooleanField(null=True)
+    BlokeMi = models.BooleanField(null=True)
+    IlaveIslemMi = models.BooleanField(null=True)
+    PozisyonSira = models.IntegerField(null=True)
+
+    SiparisAdet = models.FloatField(null=True)
+    SiparisKg = models.FloatField(null=True)
+    ToleransArti = models.FloatField(null=True)
+    ToleransEksi = models.FloatField(null=True)
+
+    SevkAdet = models.FloatField(null=True)
+    SevkKg = models.FloatField(null=True)
+    SonSevkTarihi = models.DateTimeField(null=True)
+    SevkKaynagi = models.TextField(null=True, blank=True)
+
+    KalanAdet = models.FloatField(null=True)
+    KalanKg = models.FloatField(null=True)
+    ErpKalanAdet = models.FloatField(null=True)
+    ErpKalanKg = models.FloatField(null=True)
+
+    MevcutAdet = models.FloatField(null=True)
+    MevcutKg = models.FloatField(null=True)
+    IlaveStokAdet = models.FloatField(null=True)
+    IlaveStokKg = models.FloatField(null=True)
+    SevkeHazirAdet = models.FloatField(null=True)
+    SevkeHazirKg = models.FloatField(null=True)
+    TamAdet = models.FloatField(null=True)
+    TamKg = models.FloatField(null=True)
+    TamSevkeHazirAdet = models.FloatField(null=True)
+    TamSevkeHazirKg = models.FloatField(null=True)
+
+    SevkiyattanTashihIslemSayisi = models.BigIntegerField(null=True)
+    SevkiyattanTashihAdet = models.FloatField(null=True)
+    SevkiyattanTashihKg = models.FloatField(null=True)
+    SevkiyatPozisyonTransferAdet = models.FloatField(null=True)
+    SevkiyatPozisyonTransferKg = models.FloatField(null=True)
+
+    ToleransBazKg = models.FloatField(null=True)
+    TamToleransAltAdet = models.FloatField(null=True)
+    TamToleransUstAdet = models.FloatField(null=True)
+    TamToleransAltKg = models.FloatField(null=True)
+    TamToleransUstKg = models.FloatField(null=True)
+
+    TamToleransDisiAdet = models.BooleanField(null=True)
+    TamToleransDisiKg = models.BooleanField(null=True)
+    TamToleransDisi = models.BooleanField(null=True)
+    MiktarToleransUyarisi = models.TextField(null=True, blank=True)
+
+    ManuelPlanUygun = models.BooleanField(null=True)
+    OtomatikPlanUygun = models.BooleanField(null=True)
+    OtomatikOncelik = models.IntegerField(null=True)
+
+    class Meta:
+        managed = False
+        db_table = "View_SevkiyatPlanlama"
+        verbose_name = "Sevkiyat Planlama"
+        verbose_name_plural = "Sevkiyat Planlama"
+
+    def __str__(self):
+        return f"{self.KartNo} - {self.ProfilNo} - {self.SatirTuru}"
+
 
 class SevkiyatFaturaListesi(models.Model):
     # View aynı Kimlik için birden fazla satır döndürebilir. Kimlik burada

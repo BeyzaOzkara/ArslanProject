@@ -3484,6 +3484,10 @@ def yuda_poll_context(user, yuda_id):
 
 @login_required
 def yudaDetail(request, yId):
+    return _render_yuda_detail(request, yId)
+
+
+def _render_yuda_detail(request, yId, *, show_offers=False):
     yuda_object = get_object_or_404(YudaForm, pk=yId)
     yudaD = YudaForm.objects.filter(id=yuda_object.pk)
 
@@ -3516,7 +3520,11 @@ def yudaDetail(request, yId):
 
     kalip_onay = False #satis_onay and kaliphane_grup and kaliphane_onay
     # return render(request, 'ArslanTakipApp/yudaDetail.html', {'yuda_json':data, 'data2':formatted_data2, 'files_json':files, 'comment_json':comments, 'onay':onayCount, 'ret': retCount, **yuda_poll_context(request.user, yId)})
-    return render(request, 'ArslanTakipApp/yudaDetail.html', {'yuda_json':data, 'files_json':files, 'comment_json':comments, 'onay':onayCount, 'ret': retCount, **yuda_poll_context(request.user, yId), **offer_detail_context(request.user, yuda_object), 'kalip_onay':kalip_onay})
+    context = {'yuda_json':data, 'files_json':files, 'comment_json':comments, 'onay':onayCount, 'ret': retCount, **yuda_poll_context(request.user, yId), 'kalip_onay':kalip_onay}
+    if show_offers:
+        context.update(offer_detail_context(request.user, yuda_object))
+        return render(request, 'ArslanTakipApp/yudaDetail2.html', context)
+    return render(request, 'ArslanTakipApp/yudaDetail.html', context)
 
 def yudaDetail_kalipno(request):
     kalip_no = request.POST.get('kalip_no')
@@ -3536,33 +3544,7 @@ def yudaDetail_kalipno(request):
 
 @login_required
 def yudaDetail2(request, yId):
-    yuda_object = get_object_or_404(YudaForm, pk=yId)
-    #veritabanından yuda no ile ilişkili dosyaların isimlerini al
-    yudaFiles = getFiles("YudaForm", yId)
-    files = json.dumps(list(yudaFiles), sort_keys=True, indent=1, cls=DjangoJSONEncoder)
-
-    svgData = ""
-    if yudaFiles.filter(FileTitle = "Şartname").exists():
-        fi = UploadFile.objects.get(Q(FileModel = "YudaForm") & Q(FileModelId = yId) & Q(FileTitle = 'Şartname'))
-        svgData = yudaDetailSvg(request, fi.File.path)
-        
-    yudaComments = getParentComments("YudaForm", yId, user=request.user).order_by("Tarih")
-    yudaCList = [process_comment(request.user, comment) for comment in yudaComments]
-    comments = json.dumps(yudaCList, sort_keys=True, indent=1, cls=DjangoJSONEncoder)
-
-    yudaDetails = YudaForm.objects.filter(id = yId).values()
-
-    formatted_data = format_row(yudaDetails[0])
-    
-    yList = list(yudaDetails)
-    formatted_yuda_details = format_yuda_details(yList)
-    data = json.dumps(formatted_yuda_details, sort_keys=True, indent=1, cls=DjangoJSONEncoder)
-
-    onayCount = YudaOnay.objects.filter(Yuda_id=yId, OnayDurumu=True).count()
-    retCount = YudaOnay.objects.filter(Yuda_id=yId, OnayDurumu=False).count()
-    formatted_data2 = json.dumps(formatted_data, sort_keys=True, indent=1, cls=DjangoJSONEncoder)
-    svgData = json.dumps(svgData, sort_keys=True, indent=1, cls=DjangoJSONEncoder)
-    return render(request, 'ArslanTakipApp/yudaDetail2.html', {'yuda_json':data, 'svgData': svgData, 'data2':formatted_data2, 'files_json':files, 'comment_json':comments, 'onay':onayCount, 'ret': retCount, **yuda_poll_context(request.user, yId), **offer_detail_context(request.user, yuda_object)})
+    return _render_yuda_detail(request, yId, show_offers=True)
 
 @transaction.atomic
 def yudaDetailComment(request):
