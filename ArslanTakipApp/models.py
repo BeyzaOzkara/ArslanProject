@@ -314,6 +314,58 @@ class SevkiyatPlanlama(models.Model):
     def __str__(self):
         return f"{self.KartNo} - {self.ProfilNo} - {self.SatirTuru}"
 
+class SevkiyatPlanlamaAktif(models.Model):
+    KartNo = models.BigIntegerField(primary_key=True)
+
+    FirmaKodu = models.TextField(null=True, blank=True)
+    FirmaAdi = models.TextField(null=True, blank=True)
+    SiparisNo = models.TextField(null=True, blank=True)
+    MSiparisNo = models.TextField(null=True, blank=True)
+    ProfilNo = models.TextField(null=True, blank=True)
+    YuzeyOzelligi = models.TextField(null=True, blank=True)
+    Siparismm = models.FloatField(null=True)
+    KartTuru = models.TextField(null=True, blank=True)
+
+    SiparisDurum = models.TextField(null=True, blank=True)
+    MiktarKontrolBirim = models.TextField(null=True, blank=True)
+    SonTermin = models.DateTimeField(null=True)
+    TermineGoreSira = models.DateField()
+
+    SiparisAdet = models.FloatField(null=True)
+    SiparisKg = models.FloatField(null=True)
+    SevkAdet = models.FloatField(null=True)
+    SevkKg = models.FloatField(null=True)
+    KalanAdet = models.FloatField(null=True)
+    KalanKg = models.FloatField(null=True)
+
+    MevcutAdet = models.FloatField(null=True)
+    MevcutKg = models.FloatField(null=True)
+    TamAdet = models.FloatField(null=True)
+    TamKg = models.FloatField(null=True)
+    SevkeHazirAdet = models.FloatField(null=True)
+    SevkeHazirKg = models.FloatField(null=True)
+
+    SevkeHazirMi = models.BooleanField()
+    BlokeMi = models.BooleanField()
+
+    ToleransArti = models.FloatField(null=True)
+    ToleransEksi = models.FloatField(null=True)
+    ToleransBazKg = models.FloatField(null=True)
+    TamToleransDisiAdet = models.BooleanField(null=True)
+    TamToleransDisiKg = models.BooleanField(null=True)
+
+    ManuelPlanUygun = models.BooleanField()
+    OtomatikPlanUygun = models.BooleanField()
+    OtomatikOncelik = models.IntegerField()
+
+    class Meta:
+        managed = False
+        db_table = "View_SevkiyatPlanlamaAktif"
+        verbose_name = "Aktif Sevkiyat Planlama"
+        verbose_name_plural = "Aktif Sevkiyat Planlama"
+
+    def __str__(self):
+        return f"{self.KartNo} - {self.ProfilNo} - {self.FirmaAdi}"
 
 class SevkiyatFaturaListesi(models.Model):
     # View aynı Kimlik için birden fazla satır döndürebilir. Kimlik burada
