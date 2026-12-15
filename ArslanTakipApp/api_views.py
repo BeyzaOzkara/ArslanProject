@@ -5,9 +5,40 @@ from django.http import JsonResponse
 from django.db.models import Q, Sum, Count, Avg, Max, Min, FloatField, IntegerField, DecimalField, CharField
 from django.db.models.functions import Cast
 from django.views.decorators.csrf import csrf_exempt
+from django.views.decorators.cache import never_cache
+from django.views.decorators.http import require_GET
+from django.views.decorators.vary import vary_on_cookie
 
 from django.apps import apps
 from django.db import DEFAULT_DB_ALIAS
+
+
+@never_cache
+@vary_on_cookie
+@require_GET
+def auth_session(request):
+    """Return the identity and global permissions of the current session."""
+    user = request.user
+    if not user.is_authenticated or not user.is_active:
+        return JsonResponse({'authenticated': False}, status=401)
+
+    return JsonResponse({
+        'authenticated': True,
+        'user': {
+            'id': user.pk,
+            'username': user.get_username(),
+            'first_name': user.first_name,
+            'last_name': user.last_name,
+            'full_name': user.get_full_name(),
+            'email': user.email,
+            'is_active': user.is_active,
+            'is_staff': user.is_staff,
+            'is_superuser': user.is_superuser,
+            'groups': list(user.groups.order_by('name', 'id').values('id', 'name')),
+            'permissions': sorted(user.get_all_permissions()),
+        },
+    })
+
 
 # Basic Token Authentication for the AI Agent
 AGENT_API_KEY = os.environ.get('AGENT_API_KEY', '123api')

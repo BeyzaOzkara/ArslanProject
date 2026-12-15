@@ -8,6 +8,7 @@ from .views import RegisterView, ResetPasswordView
 app_name = 'ArslanTakipApp'
 
 urlpatterns = [
+    path('api/auth/session/', api_views.auth_session, name='auth_session'),
     path('api/ai-query/dynamic', api_views.dynamic_ai_query, name='dynamic_ai_query'),
     path('api/ai-query/model-schema/', api_views.model_schema, name='model_schema'),
     path('api/ai-query/models/', api_views.model_list, name='model_list'),
