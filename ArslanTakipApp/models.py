@@ -543,6 +543,11 @@ class SiparisList(models.Model):
     YuzeyOzelligi = models.CharField(null=True)
     RenkOzelligi = models.CharField(null=True)
     RenkKodu = models.CharField(null=True)
+    AnaUrun = models.IntegerField(null=True)
+    AnaUrunKartNo = models.IntegerField(null=True)
+    AnaUrunProfilNo = models.CharField(max_length=20, null=True)
+    Bariyer = models.CharField(max_length=5, null=True)
+    Montaj = models.CharField(max_length=5, null=True)
 
     @property
     def SiparisKg(self):
