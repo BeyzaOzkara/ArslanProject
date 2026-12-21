@@ -199,7 +199,7 @@ class SevkiyatRaporu(models.Model):
     # View satırları aynı Kimlik'i tekrarlayabilir; yalnızca okuma için kullanılır.
     Kimlik = models.IntegerField(primary_key=True)
     KartTuru = models.CharField(null=True, blank=True)
-
+ 
     class Meta:
         managed = False
         db_table = 'View060_SevkiyatRaporu'
@@ -379,6 +379,21 @@ class SevkiyatFaturaListesi(models.Model):
     class Meta:
         managed = False
         db_table = 'View030_SevkiyatFaturaListesi'
+
+class KalipTeniferOmur(models.Model):
+    KalipNo = models.CharField(max_length=50, null=True)
+    Cinsi = models.CharField(max_length=50, null=True)
+    Miktar = models.FloatField(null=True)
+    IlkAgirlik = models.FloatField(null=True)
+    SonAgirlik = models.FloatField(null=True)
+    TeniferNo = models.IntegerField(null=True)
+    OmurMt = models.FloatField(null=True)
+    GozAdedi = models.IntegerField(null=True)
+    OmurKg = models.FloatField(null=True)
+
+    class Meta:
+        managed = False
+        db_table = "View019_01KalipTeniferOmur"
 
 
 class MusteriFirma(models.Model):

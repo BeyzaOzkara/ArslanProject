@@ -65,7 +65,7 @@ def require_agent_token(view_func):
 DIES_MODELS = {
     'KalipMs', 'ProfilMs', 'PresUretimRaporu', 'SiparisList', 'MusteriFirma',
     'TestereDepo', 'BilletDepoTransfer', 'HammaddePartiListesi', 'UretimBasilanBillet', 'UretimPartiAnaliz', 
-    'SevkiyatPlanlama', 'SevkiyatPlanlamaAktif'
+    'SevkiyatPlanlama', 'SevkiyatPlanlamaAktif', 'KalipTeniferOmur'
 }
 DMS_MODELS = {'EventData', 'IO_List', 'Recipe'}
 
