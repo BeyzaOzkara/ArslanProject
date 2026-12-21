@@ -536,10 +536,13 @@ class SiparisList(models.Model):
     SonTermin = models.DateTimeField(null=True)
     FirmaAdi = models.CharField(null=True)
     KondusyonTuru = models.CharField(null=True)
+    Kondusyon = models.CharField(null=True)
     BilletTuru = models.CharField(null=True)
     PresKodu = models.CharField(null=True)
     Profil_Gramaj = models.FloatField(null=True)
     YuzeyOzelligi = models.CharField(null=True)
+    RenkOzelligi = models.CharField(null=True)
+    RenkKodu = models.CharField(null=True)
 
     @property
     def SiparisKg(self):
